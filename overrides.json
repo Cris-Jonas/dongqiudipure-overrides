@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png"
@@ -237,6 +237,41 @@
       "academyPlayers": [],
       "coaches": []
     },
+    "50093632": {
+      "players": [
+        {
+          "name": "Hans Sama",
+          "role": "bottom",
+          "nationality": "法国",
+          "photoUrl": "https://static.lolesports.com/players/1768549994123_HansSama-01.png"
+        },
+        {
+          "name": "Caps",
+          "role": "mid",
+          "nationality": "丹麦",
+          "photoUrl": "https://static.lolesports.com/players/1768549998426_Caps-01.png"
+        },
+        {
+          "name": "SkewMond",
+          "role": "jungle",
+          "nationality": "法国",
+          "photoUrl": "https://static.lolesports.com/players/1768549980779_Skewmond-01.png"
+        },
+        {
+          "name": "Labrov",
+          "role": "support",
+          "nationality": "希腊",
+          "photoUrl": "https://static.lolesports.com/players/1768549989298_Labrov-01.png"
+        }
+      ],
+      "academyPlayers": [
+        {
+          "name": "Rodrigo",
+          "role": "none"
+        }
+      ],
+      "coaches": []
+    },
     "50095967": {
       "players": [
         {
@@ -467,6 +502,55 @@
       ],
       "coaches": []
     },
+    "50096139": {
+      "players": [
+        {
+          "name": "Elyoya",
+          "role": "jungle",
+          "nationality": "西班牙",
+          "photoUrl": "https://static.lolesports.com/players/1774651428253_elyoya.png"
+        },
+        {
+          "name": "Jojopyun",
+          "role": "mid",
+          "nationality": "加拿大",
+          "photoUrl": "https://static.lolesports.com/players/1774651666226_jojopyun.png"
+        },
+        {
+          "name": "Myrwn",
+          "role": "top",
+          "nationality": "西班牙",
+          "photoUrl": "https://static.lolesports.com/players/1774652336923_myrwn.png"
+        },
+        {
+          "name": "Supa",
+          "role": "bottom",
+          "nationality": "西班牙",
+          "photoUrl": "https://static.lolesports.com/players/1774652617630_supa.png"
+        },
+        {
+          "name": "Alvaro",
+          "role": "support",
+          "nationality": "西班牙",
+          "photoUrl": "https://static.lolesports.com/players/1774651304778_alvaro.png"
+        },
+        {
+          "name": "BrokenBlade",
+          "role": "top",
+          "nationality": "土耳其",
+          "photoUrl": "https://static.lolesports.com/players/1768550002850_BrokenBlade-01.png"
+        }
+      ],
+      "academyPlayers": [
+        {
+          "name": "NightSlayer",
+          "role": "top",
+          "nationality": "乌克兰",
+          "photoUrl": "https://assets.sheepesports.com/esports/lol/players/NightSlayer.png"
+        }
+      ],
+      "coaches": []
+    },
     "50096406": {
       "players": [
         {
@@ -672,6 +756,13 @@
       "role": "jungle",
       "from": "50148205",
       "to": "50095968"
+    },
+    {
+      "date": "2026-12-01",
+      "player": "BrokenBlade",
+      "role": "top",
+      "from": "50093632",
+      "to": "50096139"
     }
   ]
 }
