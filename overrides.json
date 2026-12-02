@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png"
@@ -538,6 +538,9 @@
           "name": "BrokenBlade",
           "role": "top",
           "nationality": "土耳其",
+          "otherNationalities": [
+            "德国"
+          ],
           "photoUrl": "https://static.lolesports.com/players/1768550002850_BrokenBlade-01.png"
         }
       ],
