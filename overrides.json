@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png"
@@ -91,7 +91,9 @@
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50148205.png"
     },
     "50157660": {
-      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50157660-dark-e68151a5.png"
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50157660-dark-e68151a5.png",
+      "name": "NAVI",
+      "country": "乌克兰"
     },
     "riot:DSG": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/riot-DSG-e74ff22e.png"
@@ -436,6 +438,57 @@
           "role": "mid",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769088100524_image6-2026-01-22T142115.940.png"
+        }
+      ],
+      "coaches": []
+    },
+    "50095983": {
+      "players": [
+        {
+          "name": "Ycx",
+          "role": "support",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349425414_ycx.png"
+        },
+        {
+          "name": "Weiwei",
+          "role": "jungle",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1753283383859_image675.png"
+        },
+        {
+          "name": "MISSING",
+          "role": "support",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348695392_missing.png"
+        },
+        {
+          "name": "1xn",
+          "role": "bottom",
+          "nationality": "中国香港",
+          "otherNationalities": [
+            "中国"
+          ],
+          "photoUrl": "https://static.lolesports.com/players/1768347726528_1xn.png"
+        },
+        {
+          "name": "sheer",
+          "role": "top",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349102228_sheer.png"
+        },
+        {
+          "name": "Croco",
+          "role": "jungle",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1768347904257_croco.png"
+        }
+      ],
+      "academyPlayers": [
+        {
+          "name": "Nia",
+          "role": "mid",
+          "nationality": "中国"
         }
       ],
       "coaches": []
