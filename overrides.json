@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png"
@@ -293,22 +293,10 @@
           "photoUrl": "https://static.lolesports.com/players/1769089417110_LCK_HLE_Delight_F.PNG"
         },
         {
-          "name": "Kanavi",
-          "role": "jungle",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1769089425886_LCK_HLE_Kanavi_F.PNG"
-        },
-        {
           "name": "Gumayusi",
           "role": "bottom",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769089421483_LCK_HLE_Gumayusi_F.PNG"
-        },
-        {
-          "name": "Bluffing",
-          "role": "support",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1769086484481_image6-2026-01-22T135420.093.png"
         },
         {
           "name": "Zeka",
@@ -321,6 +309,18 @@
           "role": "jungle",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1778842984822_LCK_GEN_Canyon_F.PNG"
+        },
+        {
+          "name": "Kiin",
+          "role": "top",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1778842963805_LCK_GEN_Kiin_F.PNG"
+        },
+        {
+          "name": "Life",
+          "role": "other",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769090753765_LCK_DNS_Life_F.PNG"
         }
       ],
       "academyPlayers": [
@@ -376,12 +376,6 @@
           "role": "support",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1778842969792_LCK_GEN_Duro_F.PNG"
-        },
-        {
-          "name": "Kiin",
-          "role": "top",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1778842963805_LCK_GEN_Kiin_F.PNG"
         },
         {
           "name": "Siwoo",
@@ -540,6 +534,12 @@
           "role": "top",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769087520664_LCK_T1_Doran_F.PNG"
+        },
+        {
+          "name": "Kanavi",
+          "role": "jungle",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769089425886_LCK_HLE_Kanavi_F.PNG"
         }
       ],
       "academyPlayers": [
@@ -633,6 +633,85 @@
       ],
       "coaches": []
     },
+    "50096404": {
+      "players": [
+        {
+          "name": "Kingen",
+          "role": "top",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769088303035_LCK_NS_Kingen_F.PNG"
+        },
+        {
+          "name": "Lehends",
+          "role": "support",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769088308486_LCK_NS_Lehends_F.PNG"
+        },
+        {
+          "name": "Pleata",
+          "role": "support",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769084677995_image6-2026-01-22T132347.123.png"
+        },
+        {
+          "name": "Sponge",
+          "role": "jungle",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769088325879_LCK_NS_Sponge_F.PNG"
+        },
+        {
+          "name": "Scout",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769088313446_LCK_NS_Scout_F.png"
+        },
+        {
+          "name": "Diable",
+          "role": "bottom",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1778842694156_LCK_NS_Diable_F.PNG"
+        },
+        {
+          "name": "Pyosik",
+          "role": "jungle",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769090766931_LCK_DNS_Pyosik_F.png"
+        }
+      ],
+      "academyPlayers": [
+        {
+          "name": "Calix",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769088332489_LCK_NS_Calix_F.png"
+        },
+        {
+          "name": "MihawK",
+          "role": "jungle",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769084566201_image6-2026-01-22T132214.656.png"
+        },
+        {
+          "name": "Lucy",
+          "role": "bottom",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769084487004_image6-2026-01-22T132101.252.png"
+        },
+        {
+          "name": "Janus",
+          "role": "top",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769084399354_image6-2026-01-22T131901.879.png"
+        },
+        {
+          "name": "SeTab",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769084751769_image6-2026-01-22T132525.809.png"
+        }
+      ],
+      "coaches": []
+    },
     "50096406": {
       "players": [
         {
@@ -717,6 +796,36 @@
       ],
       "coaches": []
     },
+    "50096595": {
+      "players": [
+        {
+          "name": "Dire",
+          "role": "mid",
+          "nationality": "越南",
+          "photoUrl": "https://static.lolesports.com/players/1775221979037_Dire.png"
+        },
+        {
+          "name": "Eddie",
+          "role": "bottom",
+          "nationality": "越南",
+          "photoUrl": "https://static.lolesports.com/players/1775221984176_Eddie.png"
+        },
+        {
+          "name": "Hizto",
+          "role": "jungle",
+          "nationality": "越南",
+          "photoUrl": "https://static.lolesports.com/players/1775221973791_Hizto.png"
+        },
+        {
+          "name": "Pun",
+          "role": "top",
+          "nationality": "越南",
+          "photoUrl": "https://static.lolesports.com/players/1775221968161_Pun.png"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": []
+    },
     "50148205": {
       "players": [
         {
@@ -762,16 +871,10 @@
           "photoUrl": "https://static.lolesports.com/players/1769089231683_image6-2026-01-22T143929.578.png"
         },
         {
-          "name": "Life",
+          "name": "Bluffing",
           "role": "support",
           "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1769090753765_LCK_DNS_Life_F.PNG"
-        },
-        {
-          "name": "Pyosik",
-          "role": "jungle",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1769090766931_LCK_DNS_Pyosik_F.png"
+          "photoUrl": "https://static.lolesports.com/players/1769086484481_image6-2026-01-22T135420.093.png"
         }
       ],
       "academyPlayers": [
@@ -845,6 +948,41 @@
       "role": "top",
       "from": "50093632",
       "to": "50096139"
+    },
+    {
+      "date": "2026-11-19",
+      "player": "Pyosik",
+      "role": "jungle",
+      "from": "50148205",
+      "to": "50096404"
+    },
+    {
+      "date": "2026-11-26",
+      "player": "Kiin",
+      "role": "top",
+      "from": "50095968",
+      "to": "50095967"
+    },
+    {
+      "date": "2026-11-20",
+      "player": "Kanavi",
+      "role": "jungle",
+      "from": "50095967",
+      "to": "50096114"
+    },
+    {
+      "date": "2026-11-19",
+      "player": "Bluffing",
+      "role": "support",
+      "from": "50095967",
+      "to": "50148205"
+    },
+    {
+      "date": "2026-11-23",
+      "player": "Life",
+      "role": "support",
+      "from": "50148205",
+      "to": "50095967"
     }
   ]
 }
