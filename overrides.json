@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png"
@@ -20,6 +20,10 @@
     "50096034": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096034-dark-4e03b1c6.png",
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096034-2edc8e84.png"
+    },
+    "50096078": {
+      "name": "LYON",
+      "country": "墨西哥"
     },
     "50096080": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096080.png"
@@ -98,6 +102,9 @@
     "riot:LR": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/riot-LR-fd520175.png",
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/riot-LR-dark-079fe696.png"
+    },
+    "riot:SEN": {
+      "country": "美国"
     }
   },
   "players": {
@@ -255,6 +262,9 @@
           "name": "SkewMond",
           "role": "jungle",
           "nationality": "法国",
+          "otherNationalities": [
+            "黎巴嫩"
+          ],
           "photoUrl": "https://static.lolesports.com/players/1768549980779_Skewmond-01.png"
         },
         {
