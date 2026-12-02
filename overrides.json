@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png"
@@ -438,6 +438,22 @@
           "photoUrl": "https://static.lolesports.com/players/1769088100524_image6-2026-01-22T142115.940.png"
         }
       ],
+      "coaches": []
+    },
+    "50096078": {
+      "players": [
+        {
+          "name": "Saint",
+          "role": "mid",
+          "nationality": "韩国"
+        },
+        {
+          "name": "Berserker",
+          "role": "bottom",
+          "nationality": "韩国"
+        }
+      ],
+      "academyPlayers": [],
       "coaches": []
     },
     "50096114": {
