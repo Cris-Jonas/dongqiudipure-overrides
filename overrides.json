@@ -1,8 +1,9 @@
 {
-  "version": 37,
+  "version": 38,
   "teams": {
     "50082583": {
-      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png"
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
+      "fullName": "Edward Gaming"
     },
     "50090229": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50090229.png",
@@ -17,9 +18,18 @@
     "50095968": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/95968.png"
     },
+    "50095971": {
+      "fullName": "Bilibili Gaming"
+    },
+    "50095975": {
+      "fullName": "LGD Gaming"
+    },
     "50096034": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096034-dark-4e03b1c6.png",
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096034-2edc8e84.png"
+    },
+    "50096050": {
+      "fullName": "Top Esports"
     },
     "50096078": {
       "name": "LYON",
@@ -40,7 +50,8 @@
     },
     "50096193": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096193-2b145cb5.png",
-      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096193-dark-80c4fd33.png"
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096193-dark-80c4fd33.png",
+      "fullName": "Shenzhen Ninjas In Pyjamas"
     },
     "50096406": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096406.png"
@@ -65,11 +76,15 @@
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096595-89442f19.png",
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096595-dark-e30122ea.png"
     },
+    "50097761": {
+      "fullName": "Thunder Talk Gaming"
+    },
     "50097932": {
       "name": "RA",
       "country": "中国",
       "status": "exited",
-      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50097932-be75e391.png"
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50097932-be75e391.png",
+      "fullName": "Rare Atom"
     },
     "50097939": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50097939-dark-82c1299b.png"
@@ -77,9 +92,13 @@
     "50097985": {
       "name": "LOUD"
     },
+    "50118473": {
+      "fullName": "Weibo Gaming"
+    },
     "50119587": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50119587-e1d94b6b.png",
-      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50119587-dark-941a031d.png"
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50119587-dark-941a031d.png",
+      "fullName": "Deep Cross Gaming"
     },
     "50122555": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50122555-69fdcb19.png"
