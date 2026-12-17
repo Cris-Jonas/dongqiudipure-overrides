@@ -1,5 +1,5 @@
 {
-  "version": 53,
+  "version": 54,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -47,7 +47,28 @@
       ]
     },
     "50095971": {
-      "fullName": "Bilibili Gaming"
+      "fullName": "Bilibili Gaming",
+      "history": [
+        {
+          "name": "IM",
+          "start": "2016-05-20",
+          "end": "2017-12-18",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095971-37727e5b.png"
+        },
+        {
+          "name": "EDE",
+          "start": "2015-12-25",
+          "end": "2016-05-19",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095971-2bfb0462.png",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095971-dark-0d0943e4.png"
+        },
+        {
+          "name": "BLG",
+          "start": "2017-12-18",
+          "end": "2021-11-21",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095971-fb7290f7.png"
+        }
+      ]
     },
     "50095975": {
       "fullName": "LGD Gaming"
