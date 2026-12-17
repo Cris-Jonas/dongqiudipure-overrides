@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -54,7 +54,15 @@
       "fullName": "Shenzhen Ninjas In Pyjamas"
     },
     "50096406": {
-      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096406.png"
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096406.png",
+      "history": [
+        {
+          "name": "SKT",
+          "start": "2014-02-15",
+          "end": "2019-11-11",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096406-7e86504d.png"
+        }
+      ]
     },
     "50096412": {
       "name": "KT",
