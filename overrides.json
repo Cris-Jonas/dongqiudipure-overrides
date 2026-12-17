@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -255,7 +255,25 @@
     },
     "50096595": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096595-89442f19.png",
-      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096595-dark-e30122ea.png"
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096595-dark-e30122ea.png",
+      "history": [
+        {
+          "name": "TW",
+          "start": "2022-05-30",
+          "end": "2024-12-06",
+          "logo": "https://sd.qunliao.info/fastdfs7/M00/05/FE/rBUBsmUTiBiAfycZAAAUGm5-rDA648.png",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096595-dark-2aaf1a21.webp",
+          "teamId": "50123403",
+          "merged": true
+        },
+        {
+          "name": "TS",
+          "start": "2020-02-13",
+          "end": "2024-12-06",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096595-47bcdf47.webp",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096595-dark-9bb2fe9a.webp"
+        }
+      ]
     },
     "50097761": {
       "fullName": "Thunder Talk Gaming"
