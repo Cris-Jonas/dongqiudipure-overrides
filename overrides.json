@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -26,9 +26,15 @@
         },
         {
           "name": "GEN",
-          "start": "2018-05-04",
+          "start": "2018-05-03",
           "end": "2026-01-06",
           "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095968-07c2f2d2.png"
+        },
+        {
+          "name": "SSG",
+          "start": "2013-09-07",
+          "end": "2017-11-30",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095968-3939eaef.png"
         }
       ]
     },
