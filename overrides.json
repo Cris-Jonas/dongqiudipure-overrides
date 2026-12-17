@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -16,7 +16,21 @@
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50095967-dark-a3ccba73.png"
     },
     "50095968": {
-      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/95968.png"
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/95968.png",
+      "history": [
+        {
+          "name": "KSV",
+          "start": "2017-11-30",
+          "end": "2018-05-03",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095968-030f6d7a.png"
+        },
+        {
+          "name": "GEN",
+          "start": "2018-05-04",
+          "end": "2026-01-06",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095968-07c2f2d2.png"
+        }
+      ]
     },
     "50095971": {
       "fullName": "Bilibili Gaming"
