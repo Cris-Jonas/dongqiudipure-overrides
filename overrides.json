@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -232,6 +232,14 @@
         }
       ]
     },
+    "50096128": {
+      "name": "100T",
+      "fullName": "100 Thieves",
+      "country": "美国",
+      "status": "exited",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096128-8e6e58df.webp",
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096128-dark-bf8cc313.webp"
+    },
     "50096135": {
       "name": "FPX",
       "history": [
@@ -315,6 +323,21 @@
       "fullName": "KT Rolster",
       "country": "韩国",
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096412-6484af7e.png"
+    },
+    "50096416": {
+      "name": "OPT",
+      "fullName": "Optic Gaming",
+      "country": "美国",
+      "history": [
+        {
+          "name": "IMT",
+          "start": "2019-10-09",
+          "end": "2024-10-31",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096416-37778075.webp"
+        }
+      ],
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096416-a2da0ca0.webp",
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096416-dark-ab725cc2.webp"
     },
     "50096420": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096420-f8ae0e76.png",
