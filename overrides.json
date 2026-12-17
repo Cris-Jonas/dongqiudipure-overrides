@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -144,6 +144,16 @@
     },
     "50097939": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50097939-dark-82c1299b.png"
+    },
+    "50097940": {
+      "history": [
+        {
+          "name": "BDS",
+          "start": "2021-12-17",
+          "end": "2025-12-15",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50097940-193c56fc.png"
+        }
+      ]
     },
     "50097985": {
       "name": "LOUD"
