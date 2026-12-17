@@ -1,5 +1,5 @@
 {
-  "version": 74,
+  "version": 75,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -37,6 +37,22 @@
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50093635-dark-f440ef33.webp",
       "country": "美国",
       "status": "exited"
+    },
+    "50093644": {
+      "history": [
+        {
+          "name": "R7",
+          "start": "2017-12-05",
+          "end": "2022-10-04",
+          "logo": "https://sd.qunliao.info/fastdfs5/M00/41/D9/rB8CCl9lzI-AP9SRAAEJewXCSiI168.png"
+        },
+        {
+          "name": "LYON",
+          "start": "2024-10-31",
+          "logo": "https://sd.qunliao.info/fastdfs8/M00/FA/11/rBXRn2m47XyAYHBAAAA8WnWqSSM152.png",
+          "teamId": "50096078"
+        }
+      ]
     },
     "50095964": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50095964-de44c987.png"
