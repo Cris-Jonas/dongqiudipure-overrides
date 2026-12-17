@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -11,9 +11,22 @@
       "history": [
         {
           "name": "DRX",
-          "start": "2019-10-09",
+          "start": "2023-01-01",
           "end": "2026-03-19",
-          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50090229-9ff3ffd9.png"
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50090229-9ff3ffd9.png",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50090229-dark-26bcc2b5.webp"
+        },
+        {
+          "name": "DRX",
+          "start": "2019-10-09",
+          "end": "2023-01-01",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50090229-c5b2423c.webp"
+        },
+        {
+          "name": "KZ",
+          "start": "2018-01-07",
+          "end": "2019-10-09",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50090229-9ddd00e7.webp"
         }
       ]
     },
@@ -79,7 +92,32 @@
       ]
     },
     "50095975": {
-      "fullName": "LGD Gaming"
+      "fullName": "LGD Gaming",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50095975-12af4246.webp",
+      "history": [
+        {
+          "name": "LGD",
+          "start": "2020-01-01",
+          "end": "2021-01-08",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095975-373712ce.webp"
+        },
+        {
+          "name": "LGD",
+          "start": "2019-01-01",
+          "end": "2020-01-01",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095975-6cdd8b84.webp"
+        }
+      ]
+    },
+    "50095983": {
+      "history": [
+        {
+          "name": "SS",
+          "start": "2015-01-01",
+          "end": "2019-05-20",
+          "logo": "https://sd.qunliao.info/fastdfs6/M00/39/84/rBUCgGO-JM-AO8NJAACaGm0ukS4671.jpg"
+        }
+      ]
     },
     "50096034": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096034-dark-4e03b1c6.png",
@@ -401,6 +439,8 @@
           "name": "RGE",
           "start": "2023-11-03",
           "end": "2025-06-13",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50157660-cc0faef0.webp",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50157660-dark-46a00347.webp",
           "teamId": "50096189"
         }
       ]
