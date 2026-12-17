@@ -1,5 +1,5 @@
 {
-  "version": 68,
+  "version": 69,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -121,7 +121,16 @@
     },
     "50096034": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096034-dark-4e03b1c6.png",
-      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096034-2edc8e84.png"
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096034-2edc8e84.png",
+      "history": [
+        {
+          "name": "TL",
+          "start": "2015-01-06",
+          "end": "2026-01-01",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096034-06f40bdd.webp",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096034-dark-df997789.webp"
+        }
+      ]
     },
     "50096038": {
       "status": "exited"
@@ -2240,6 +2249,11 @@
           "role": "jungle",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769088325879_LCK_NS_Sponge_F.PNG"
+        },
+        {
+          "name": "charlotte",
+          "role": "mid",
+          "nationality": "中国"
         }
       ],
       "academyPlayers": [],
