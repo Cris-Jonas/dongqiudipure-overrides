@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 50,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -162,7 +162,21 @@
     },
     "50137488": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/137488.png",
-      "history": []
+      "history": [
+        {
+          "name": "LSB",
+          "start": "2021-06-01",
+          "end": "2023-12-15",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50137488-5f087e84.png",
+          "teamId": "50096115"
+        },
+        {
+          "name": "FOX",
+          "start": "2023-12-15",
+          "end": "2024-12-12",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50137488-1f46c298.png"
+        }
+      ]
     },
     "50148205": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50148205.png",
