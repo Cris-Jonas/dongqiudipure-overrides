@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -307,6 +307,11 @@
       "fullName": "Shenzhen Ninjas In Pyjamas",
       "name": "NIP"
     },
+    "50096264": {
+      "name": "BLG.J",
+      "country": "中国",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096264-cd73b322.webp"
+    },
     "50096406": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096406.png",
       "history": [
@@ -334,6 +339,13 @@
           "start": "2019-10-09",
           "end": "2024-10-31",
           "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096416-37778075.webp"
+        },
+        {
+          "name": "OPT",
+          "start": "2017-11-20",
+          "end": "2019-10-09",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096416-a2da0ca0.webp",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096416-dark-ab725cc2.webp"
         }
       ],
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096416-a2da0ca0.webp",
@@ -375,6 +387,19 @@
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096567-36a54532.png",
       "country": "巴西"
     },
+    "50096587": {
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096587-dark-8d9bcb32.webp",
+      "country": "日本",
+      "history": [
+        {
+          "name": "SHG",
+          "start": "2019-12-20",
+          "end": "2024-06-01",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096587-239761ab.webp",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096587-dark-8c89cfff.webp"
+        }
+      ]
+    },
     "50096595": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096595-89442f19.png",
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096595-dark-e30122ea.png",
@@ -396,6 +421,11 @@
           "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096595-dark-9bb2fe9a.webp"
         }
       ]
+    },
+    "50096616": {
+      "name": "LGD.Y",
+      "fullName": "LGD Gaming Youth Team",
+      "country": "中国"
     },
     "50097761": {
       "fullName": "Thunder Talk Gaming"
