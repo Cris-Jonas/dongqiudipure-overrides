@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -21,7 +21,15 @@
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50095964-de44c987.png"
     },
     "50095967": {
-      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50095967-dark-a3ccba73.png"
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50095967-dark-a3ccba73.png",
+      "history": [
+        {
+          "name": "ROX",
+          "start": "2014-11-14",
+          "end": "2018-04-16",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095967-166f7500.png"
+        }
+      ]
     },
     "50095968": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/95968.png",
