@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -155,7 +155,30 @@
     },
     "50096078": {
       "name": "LYON",
-      "country": "墨西哥"
+      "country": "墨西哥",
+      "history": [
+        {
+          "name": "R7",
+          "start": "2017-12-05",
+          "end": "2024-10-31",
+          "logo": "https://sd.qunliao.info/fastdfs6/M00/AE/79/rBUCgGRHNTeADIyzAAAoDsSjmDs87.webp",
+          "teamId": "50093644"
+        },
+        {
+          "name": "6K",
+          "start": "2021-05-25",
+          "end": "2024-10-31",
+          "logo": "https://sd.qunliao.info/fastdfs7/M00/2F/38/rBUBsmWl472AVzfFAAAYYmPk0Ic490.png",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096078-dark-287a9779.webp",
+          "teamId": "50122494"
+        },
+        {
+          "name": "LYN",
+          "start": "2013-04-02",
+          "end": "2017-12-05",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096078-3fe82484.webp"
+        }
+      ]
     },
     "50096080": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096080.png"
