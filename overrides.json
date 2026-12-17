@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -105,6 +105,11 @@
     },
     "50127400": {
       "country": "巴西"
+    },
+    "50127403": {
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50127403-3a0f4bbf.png",
+      "name": "KEYD",
+      "fullName": "Keyd Stars"
     },
     "50135737": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/135737.png"
