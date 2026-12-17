@@ -1,5 +1,5 @@
 {
-  "version": 48,
+  "version": 49,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -165,7 +165,33 @@
       "history": []
     },
     "50148205": {
-      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50148205.png"
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50148205.png",
+      "history": [
+        {
+          "name": "DNF",
+          "start": "2025-01-01",
+          "end": "2025-12-22",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50148205-8522def6.png"
+        },
+        {
+          "name": "KDF",
+          "start": "2021-12-22",
+          "end": "2025-01-01",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50148205-cf758c31.png"
+        },
+        {
+          "name": "AF",
+          "start": "2020-12-09",
+          "end": "2021-12-22",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50148205-da011e31.png"
+        },
+        {
+          "name": "AF",
+          "start": "2015-12-29",
+          "end": "2020-12-09",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50148205-ba03f238.png"
+        }
+      ]
     },
     "50157660": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50157660-dark-e68151a5.png",
