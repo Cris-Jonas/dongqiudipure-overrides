@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -147,6 +147,19 @@
     },
     "50096423": {
       "name": "TH"
+    },
+    "50096432": {
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096432-4566a9c9.png",
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096432-dark-99bbb5c1.png",
+      "history": [
+        {
+          "name": "DFM",
+          "start": "2016-01-01",
+          "end": "2022-12-12",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096432-f18443f6.png",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096432-dark-db89cc12.png"
+        }
+      ]
     },
     "50096443": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096443-dark-67428153.png",
