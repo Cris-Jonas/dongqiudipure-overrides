@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -60,7 +60,21 @@
     },
     "50096114": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096114.png",
-      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096114-dark.png"
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096114-dark.png",
+      "history": [
+        {
+          "name": "DK",
+          "start": "2021-01-07",
+          "end": "2023-01-09",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096114-95dd8a85.png"
+        },
+        {
+          "name": "DWG",
+          "start": "2017-05-28",
+          "end": "2021-01-07",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096114-b8f95825.png"
+        }
+      ]
     },
     "50096137": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096137-dark-e32326a5.png"
@@ -127,7 +141,16 @@
       "name": "LOUD"
     },
     "50118473": {
-      "fullName": "Weibo Gaming"
+      "fullName": "Weibo Gaming",
+      "history": [
+        {
+          "name": "SN",
+          "start": "2016-12-28",
+          "end": "2021-11-22",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50118473-9ba7a73e.png"
+        }
+      ],
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50118473-ed9bda91.png"
     },
     "50119587": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50119587-e1d94b6b.png",
