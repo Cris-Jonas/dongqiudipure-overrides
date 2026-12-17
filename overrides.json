@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1095,12 +1095,6 @@
           "photoUrl": "https://static.lolesports.com/players/1769088303035_LCK_NS_Kingen_F.PNG"
         },
         {
-          "name": "Sponge",
-          "role": "jungle",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1769088325879_LCK_NS_Sponge_F.PNG"
-        },
-        {
           "name": "Diable",
           "role": "bottom",
           "nationality": "韩国",
@@ -1519,12 +1513,6 @@
           "photoUrl": "https://static.lolesports.com/players/1769090748726_LCK_DNS_deokdam_F.PNG"
         },
         {
-          "name": "Peter",
-          "role": "support",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1769090762247_LCK_DNS_Peter_F.PNG"
-        },
-        {
           "name": "Bluffing",
           "role": "support",
           "nationality": "韩国",
@@ -1579,6 +1567,24 @@
           "photoUrl": "https://static.lolesports.com/players/1769089231683_image6-2026-01-22T143929.578.png"
         }
       ],
+      "coaches": []
+    },
+    "riot:TE": {
+      "players": [
+        {
+          "name": "Peter",
+          "role": "support",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769090762247_LCK_DNS_Peter_F.PNG"
+        },
+        {
+          "name": "Sponge",
+          "role": "jungle",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769088325879_LCK_NS_Sponge_F.PNG"
+        }
+      ],
+      "academyPlayers": [],
       "coaches": []
     }
   },
@@ -1792,6 +1798,20 @@
       "role": "bottom",
       "from": "50096034",
       "to": "50095964"
+    },
+    {
+      "date": "2026-12-15",
+      "player": "Peter",
+      "role": "support",
+      "from": "50148205",
+      "to": "riot:TE"
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Sponge",
+      "role": "jungle",
+      "from": "50096404",
+      "to": "riot:TE"
     }
   ]
 }
