@@ -1,5 +1,5 @@
 {
-  "version": 75,
+  "version": 76,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -141,6 +141,16 @@
           "start": "2015-01-01",
           "end": "2019-05-20",
           "logo": "https://sd.qunliao.info/fastdfs6/M00/39/84/rBUCgGO-JM-AO8NJAACaGm0ukS4671.jpg"
+        }
+      ]
+    },
+    "50095984": {
+      "history": [
+        {
+          "name": "JDG",
+          "start": "2017-05-20",
+          "end": "2021-05-23",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095984-625a8958.webp"
         }
       ]
     },
@@ -413,6 +423,27 @@
           "end": "2024-06-01",
           "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096587-239761ab.webp",
           "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096587-dark-8c89cfff.webp"
+        }
+      ]
+    },
+    "50096589": {
+      "status": "exited",
+      "name": "PSG",
+      "fullName": "PSG Talon",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096589-33163b8d.webp",
+      "country": "中国香港",
+      "history": [
+        {
+          "name": "TLN",
+          "start": "2025-01-05",
+          "end": "2025-07-15",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096589-d394cfb6.webp"
+        },
+        {
+          "name": "PSG",
+          "start": "2020-06-18",
+          "end": "2025-01-05",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096589-2f3159db.webp"
         }
       ]
     },
