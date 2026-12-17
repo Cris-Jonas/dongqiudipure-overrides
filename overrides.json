@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -295,6 +295,18 @@
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50157660-dark-e68151a5.png",
       "name": "NAVI",
       "country": "乌克兰"
+    },
+    "50164664": {
+      "history": [
+        {
+          "name": "VKE",
+          "start": "2018-05-27",
+          "end": "2025-12-30",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50164664-1bd980c8.png",
+          "teamId": "50137609",
+          "merged": true
+        }
+      ]
     },
     "riot:DSG": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/riot-DSG-e74ff22e.png"
