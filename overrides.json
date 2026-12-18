@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 84,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -504,7 +504,21 @@
       "country": "中国"
     },
     "50097761": {
-      "fullName": "Thunder Talk Gaming"
+      "fullName": "Thunder Talk Gaming",
+      "history": [
+        {
+          "name": "DMO",
+          "start": "2019-05-23",
+          "end": "2020-09-15",
+          "logo": "https://sd.qunliao.info/fastdfs6/M00/39/8F/rBUCgGO-JkyAcBSPAABnV0uYoq0568.png"
+        },
+        {
+          "name": "SDG",
+          "start": "2017-12-25",
+          "end": "2019-05-22",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50097761-af205df3.webp"
+        }
+      ]
     },
     "50097932": {
       "name": "RA",
