@@ -1,5 +1,5 @@
 {
-  "version": 77,
+  "version": 78,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1388,12 +1388,6 @@
           "photoUrl": "https://static.lolesports.com/players/1768349226496_vampire.png"
         },
         {
-          "name": "HongQ",
-          "role": "mid",
-          "nationality": "中国台湾",
-          "photoUrl": "https://static.lolesports.com/players/1768348294988_hongq.png"
-        },
-        {
           "name": "Xiaoxu",
           "role": "top",
           "nationality": "中国",
@@ -1484,6 +1478,12 @@
           "role": "top",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768347704727_369.png"
+        },
+        {
+          "name": "HongQ",
+          "role": "mid",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1768348294988_hongq.png"
         }
       ],
       "academyPlayers": [],
@@ -1520,6 +1520,53 @@
         }
       ],
       "academyPlayers": [],
+      "coaches": []
+    },
+    "50096080": {
+      "players": [
+        {
+          "name": "Kiaya",
+          "role": "top",
+          "nationality": "越南",
+          "photoUrl": "https://static.lolesports.com/players/1769231292377_Kiaya.png"
+        },
+        {
+          "name": "Artemis",
+          "role": "bottom",
+          "nationality": "越南",
+          "photoUrl": "https://static.lolesports.com/players/1769231486961_Artemis.png"
+        },
+        {
+          "name": "Gloryy",
+          "role": "mid",
+          "nationality": "越南",
+          "photoUrl": "https://assets.sheepesports.com/esports/lol/players/Gloryy.png"
+        },
+        {
+          "name": "Taki",
+          "role": "support",
+          "nationality": "越南",
+          "photoUrl": "https://static.lolesports.com/players/1769231527706_Taki.png"
+        },
+        {
+          "name": "Draktharr",
+          "role": "jungle",
+          "nationality": "越南",
+          "photoUrl": "https://static.lolesports.com/players/1769231353199_Draktharr.png"
+        },
+        {
+          "name": "Sylvie",
+          "role": "jungle",
+          "nationality": "韩国"
+        }
+      ],
+      "academyPlayers": [
+        {
+          "name": "Tiphat",
+          "role": "jungle",
+          "nationality": "越南"
+        }
+      ],
       "coaches": []
     },
     "50096114": {
@@ -1904,12 +1951,6 @@
           "photoUrl": "https://assets.sheepesports.com/esports/lol/players/Carim.png"
         },
         {
-          "name": "Guti",
-          "role": "mid",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1769083583495_image6-2026-01-22T130511.010.png"
-        },
-        {
           "name": "Cypher",
           "role": "bottom",
           "nationality": "韩国",
@@ -1991,6 +2032,12 @@
           "role": "mid",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1784888585781_Fiesta-01.png"
+        },
+        {
+          "name": "Guti",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769083583495_image6-2026-01-22T130511.010.png"
         }
       ],
       "academyPlayers": [
@@ -2754,6 +2801,27 @@
       "role": "jungle",
       "from": "50096137",
       "to": "50095984"
+    },
+    {
+      "date": "2026-12-18",
+      "player": "HongQ",
+      "role": "mid",
+      "from": "50095984",
+      "to": "50096050"
+    },
+    {
+      "date": "2026-12-17",
+      "player": "Sylvie",
+      "role": "jungle",
+      "from": "50096412",
+      "to": "50096080"
+    },
+    {
+      "date": "2026-12-16",
+      "player": "Guti",
+      "role": "mid",
+      "from": "50096406",
+      "to": "50096420"
     }
   ]
 }
