@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -544,6 +544,30 @@
     },
     "50122555": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50122555-69fdcb19.png"
+    },
+    "50124413": {
+      "status": "exited",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50124413-bf939521.webp",
+      "history": [
+        {
+          "name": "IE",
+          "start": "2024-11-08",
+          "end": "2025-06-23",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50124413-f3c93da0.webp"
+        },
+        {
+          "name": "ISG",
+          "start": "2020-01-10",
+          "end": "2024-11-08",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50124413-be47f4c8.webp"
+        },
+        {
+          "name": "ISG",
+          "start": "2013-09-04",
+          "end": "2020-01-10",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50124413-bf939521.webp"
+        }
+      ]
     },
     "50127400": {
       "country": "巴西"
