@@ -1,5 +1,5 @@
 {
-  "version": 87,
+  "version": 88,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -2389,6 +2389,65 @@
         }
       ],
       "coaches": []
+    },
+    "50119587": {
+      "players": [
+        {
+          "name": "Pop9",
+          "role": "jungle",
+          "realName": "Wu Yi-han",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769232940755_Pop9.png"
+        },
+        {
+          "name": "Flauren",
+          "role": "top",
+          "realName": "Lo Chak Kin",
+          "nationality": "中国香港",
+          "photoUrl": "https://static.lolesports.com/players/1769232909918_Flauren.png"
+        },
+        {
+          "name": "HongSuo",
+          "role": "mid",
+          "realName": "Kuo Bei-yi",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769232968075_HongSuo.png"
+        },
+        {
+          "name": "ShiauC",
+          "role": "support",
+          "realName": "Liu Chia-hao",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769233035363_ShiauC.png"
+        },
+        {
+          "name": "XiaoXiang",
+          "role": "mid",
+          "realName": "Liao Yi-xiang",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769233082016_XiaoXiang.png"
+        },
+        {
+          "name": "Feng",
+          "role": "bottom",
+          "realName": "Chen Chun-feng",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769233007340_Feng.png"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": [
+        {
+          "name": "REFRA1N",
+          "role": "coach",
+          "realName": "Chen Kuan-ting"
+        },
+        {
+          "name": "Lxz",
+          "role": "coach",
+          "realName": "Chiu Liang-jung"
+        }
+      ]
     },
     "50124449": {
       "players": [
