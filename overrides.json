@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -556,7 +556,8 @@
       "fullName": "Deep Cross Gaming"
     },
     "50122555": {
-      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50122555-69fdcb19.png"
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50122555-69fdcb19.png",
+      "status": "exited"
     },
     "50124413": {
       "status": "exited",
