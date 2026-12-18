@@ -1,5 +1,5 @@
 {
-  "version": 82,
+  "version": 83,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1283,12 +1283,6 @@
     "50095976": {
       "players": [
         {
-          "name": "JiaQi",
-          "role": "bottom",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1775225631369_jiaqi.png"
-        },
-        {
           "name": "Wei",
           "role": "jungle",
           "nationality": "中国",
@@ -1494,28 +1488,10 @@
     "50096050": {
       "players": [
         {
-          "name": "Tian",
-          "role": "jungle",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1775225951328_tian.png"
-        },
-        {
           "name": "ZUIAN",
           "role": "top",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1775226028458_zuian.png"
-        },
-        {
-          "name": "Zhuo",
-          "role": "support",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768349462733_zhuo.png"
-        },
-        {
-          "name": "JackeyLove",
-          "role": "bottom",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768348354504_jackeylove.png"
         },
         {
           "name": "369",
@@ -1528,9 +1504,40 @@
           "role": "mid",
           "nationality": "中国台湾",
           "photoUrl": "https://static.lolesports.com/players/1768348294988_hongq.png"
+        },
+        {
+          "name": "JiaQi",
+          "role": "bottom",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1775225631369_jiaqi.png"
+        },
+        {
+          "name": "fengyue",
+          "role": "support",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348013713_fengyue.png"
         }
       ],
-      "academyPlayers": [],
+      "academyPlayers": [
+        {
+          "name": "Tian",
+          "role": "jungle",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1775225951328_tian.png"
+        },
+        {
+          "name": "Zhuo",
+          "role": "support",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349462733_zhuo.png"
+        },
+        {
+          "name": "JackeyLove",
+          "role": "bottom",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348354504_jackeylove.png"
+        }
+      ],
       "coaches": []
     },
     "50096078": {
@@ -1841,12 +1848,6 @@
     },
     "50096193": {
       "players": [
-        {
-          "name": "fengyue",
-          "role": "support",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768348013713_fengyue.png"
-        },
         {
           "name": "Photic",
           "role": "bottom",
@@ -2866,6 +2867,20 @@
       "role": "mid",
       "from": "50096406",
       "to": "50096420"
+    },
+    {
+      "date": "2026-12-18",
+      "player": "JiaQi",
+      "role": "bottom",
+      "from": "50095976",
+      "to": "50096050"
+    },
+    {
+      "date": "2026-12-18",
+      "player": "fengyue",
+      "role": "support",
+      "from": "50096193",
+      "to": "50096050"
     }
   ]
 }
