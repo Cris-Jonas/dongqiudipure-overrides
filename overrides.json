@@ -1,5 +1,5 @@
 {
-  "version": 88,
+  "version": 89,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -576,7 +576,7 @@
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50118140-ac3d2b20.webp"
     },
     "50118142": {
-      "name": "WP",
+      "name": "WPE",
       "fullName": "West Point Esports",
       "country": "菲律宾"
     },
@@ -592,6 +592,13 @@
       ],
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50118473-ed9bda91.png",
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50118473-dark-9a270adc.png"
+    },
+    "50118981": {
+      "name": "MSF",
+      "status": "exited",
+      "fullName": "Misfits Gaming",
+      "country": "德国",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50118981-16e71f27.webp"
     },
     "50119587": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50119587-e1d94b6b.png",
