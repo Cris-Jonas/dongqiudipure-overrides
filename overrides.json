@@ -1,5 +1,5 @@
 {
-  "version": 76,
+  "version": 77,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -207,6 +207,16 @@
           "start": "2016-12-01",
           "end": "2017-12-20",
           "logo": "https://sd.qunliao.info/fastdfs6/M00/39/99/rBUCgGO-J7uAPdzBAACphZgdzn8886.png"
+        }
+      ]
+    },
+    "50096059": {
+      "history": [
+        {
+          "name": "FLY",
+          "start": "2017-11-19",
+          "end": "2021-05-25",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096059-068833ad.png"
         }
       ]
     },
@@ -654,6 +664,12 @@
       "fullName": "Trace Esports",
       "country": "中国",
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/riot-TE-4fdc68a7.png"
+    },
+    "riot:XLG": {
+      "name": "XLG",
+      "fullName": "Xi Lai Gaming",
+      "country": "中国",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/riot-XLG-aa4d0e98.png"
     }
   },
   "players": {
