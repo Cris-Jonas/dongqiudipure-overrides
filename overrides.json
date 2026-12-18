@@ -1,5 +1,5 @@
 {
-  "version": 79,
+  "version": 80,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -393,6 +393,19 @@
     },
     "50096423": {
       "name": "TH"
+    },
+    "50096431": {
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096431-af0c35f2.webp",
+      "country": "巴西",
+      "history": [
+        {
+          "name": "KBM",
+          "start": "2013-09-01",
+          "end": "2022-12-31",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096431-3041e423.webp"
+        }
+      ],
+      "fullName": "KaBuM! IDL"
     },
     "50096432": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096432-4566a9c9.png",
