@@ -1,5 +1,5 @@
 {
-  "version": 81,
+  "version": 82,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -37,6 +37,12 @@
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50093635-dark-f440ef33.webp",
       "country": "美国",
       "status": "exited"
+    },
+    "50093641": {
+      "name": "INTZ",
+      "fullName": "INTZ",
+      "country": "巴西",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50093641-503dfcb3.webp"
     },
     "50093644": {
       "history": [
