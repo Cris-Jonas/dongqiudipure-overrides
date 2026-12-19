@@ -1,5 +1,5 @@
 {
-  "version": 92,
+  "version": 93,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1370,6 +1370,11 @@
           "role": "bottom",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768347950403_elk.png"
+        },
+        {
+          "name": "chesterbb",
+          "role": "bottom",
+          "nationality": "中国"
         }
       ],
       "academyPlayers": [
@@ -1478,12 +1483,6 @@
     },
     "50095984": {
       "players": [
-        {
-          "name": "GALA",
-          "role": "bottom",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768348104959_gala.png"
-        },
         {
           "name": "Vampire",
           "role": "support",
@@ -2048,6 +2047,11 @@
         }
       ]
     },
+    "50096264": {
+      "players": [],
+      "academyPlayers": [],
+      "coaches": []
+    },
     "50096404": {
       "players": [
         {
@@ -2449,6 +2453,17 @@
           "role": "support",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1768348738615_moham.png"
+        },
+        {
+          "name": "Later",
+          "role": "bottom",
+          "nationality": "中国"
+        },
+        {
+          "name": "GALA",
+          "role": "bottom",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348104959_gala.png"
         }
       ],
       "academyPlayers": [],
@@ -3197,6 +3212,20 @@
       "player": "Elk",
       "role": "bottom",
       "from": "50118473",
+      "to": "50095976"
+    },
+    {
+      "date": "2026-12-19",
+      "player": "GALA",
+      "role": "bottom",
+      "from": "50095984",
+      "to": "50118473"
+    },
+    {
+      "date": "2026-12-19",
+      "player": "chesterbb",
+      "role": "bottom",
+      "from": "50096264",
       "to": "50095976"
     }
   ]
