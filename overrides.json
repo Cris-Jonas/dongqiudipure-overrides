@@ -1,5 +1,5 @@
 {
-  "version": 93,
+  "version": 94,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1544,10 +1544,45 @@
           "role": "top",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769752562927_morgan.png"
+        },
+        {
+          "name": "Ackerman",
+          "role": "support",
+          "nationality": "阿根廷",
+          "photoUrl": "https://static.lolesports.com/players/1785139928559_LOS_Ackerman-1copy.png"
+        },
+        {
+          "name": "FBI",
+          "role": "bottom",
+          "nationality": "澳大利亚",
+          "otherNationalities": [
+            "中国"
+          ]
         }
       ],
       "academyPlayers": [],
       "coaches": []
+    },
+    "50096038": {
+      "players": [
+        {
+          "name": "Ben01",
+          "role": "none"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": [
+        {
+          "name": "Doruk",
+          "role": "coach",
+          "realName": "Doruk Hacioglu"
+        },
+        {
+          "name": "Simon",
+          "role": "coach",
+          "realName": "Simão Oliveira"
+        }
+      ]
     },
     "50096050": {
       "players": [
@@ -2358,7 +2393,10 @@
         {
           "name": "Busio",
           "role": "support",
-          "nationality": "美国",
+          "nationality": "波兰",
+          "otherNationalities": [
+            "美国"
+          ],
           "photoUrl": "https://static.lolesports.com/players/1774651329556_busio.png"
         },
         {
@@ -2584,6 +2622,36 @@
           "realName": "Liu Sheng-wei"
         }
       ]
+    },
+    "50135737": {
+      "players": [
+        {
+          "name": "Curse",
+          "role": "jungle",
+          "nationality": "巴西",
+          "photoUrl": "https://static.lolesports.com/players/1785139911386_LOS_Curse-1copy.png"
+        },
+        {
+          "name": "Zest",
+          "role": "top",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1785139905307_LOS_Zest-1copy.png"
+        },
+        {
+          "name": "Feisty",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1785139916710_LOS_Feisty-5copy.png"
+        },
+        {
+          "name": "Duduhh",
+          "role": "bottom",
+          "nationality": "巴西",
+          "photoUrl": "https://static.lolesports.com/players/1785139922550_LOS_Duduhh-1copy.png"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": []
     },
     "50137165": {
       "players": [
@@ -2853,6 +2921,46 @@
         }
       ],
       "academyPlayers": [],
+      "coaches": []
+    },
+    "riot:KCB": {
+      "players": [
+        {
+          "name": "Yukino",
+          "role": "jungle",
+          "nationality": "美国",
+          "photoUrl": "https://static.lolesports.com/players/1768550253363_Yukino-01.png"
+        },
+        {
+          "name": "Tao",
+          "role": "top",
+          "nationality": "意大利",
+          "otherNationalities": [
+            "中国"
+          ],
+          "photoUrl": "https://static.lolesports.com/players/1768550248273_Tao-01.png"
+        },
+        {
+          "name": "Kamiloo",
+          "role": "mid",
+          "nationality": "法国",
+          "photoUrl": "https://static.lolesports.com/players/1768550239653_Kamiloo-01.png"
+        },
+        {
+          "name": "Prime",
+          "role": "support",
+          "nationality": "法国",
+          "photoUrl": "https://static.lolesports.com/players/1768550244013_Prime-01.png"
+        }
+      ],
+      "academyPlayers": [
+        {
+          "name": "Looki",
+          "role": "bottom",
+          "nationality": "德国",
+          "photoUrl": "https://assets.sheepesports.com/esports/lol/players/Looki.png"
+        }
+      ],
       "coaches": []
     }
   },
@@ -3227,6 +3335,20 @@
       "role": "bottom",
       "from": "50096264",
       "to": "50095976"
+    },
+    {
+      "date": "2026-12-10",
+      "player": "Ackerman",
+      "role": "support",
+      "from": "50135737",
+      "to": "50096034"
+    },
+    {
+      "date": "2026-12-06",
+      "player": "FBI",
+      "role": "bottom",
+      "from": "50096038",
+      "to": "50096034"
     }
   ]
 }
