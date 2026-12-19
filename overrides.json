@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -356,6 +356,10 @@
       "name": "BLG.J",
       "country": "中国",
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096264-cd73b322.webp"
+    },
+    "50096304": {
+      "status": "exited",
+      "fullName": "CERBERUS Esports"
     },
     "50096404": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096404-33f05f69.webp"
