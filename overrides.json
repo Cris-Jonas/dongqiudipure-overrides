@@ -1,5 +1,5 @@
 {
-  "version": 94,
+  "version": 95,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -2118,6 +2118,11 @@
           "role": "mid",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769088332489_LCK_NS_Calix_F.png"
+        },
+        {
+          "name": "Deft",
+          "role": "bottom",
+          "nationality": "韩国"
         }
       ],
       "academyPlayers": [
@@ -2709,6 +2714,9 @@
           "role": "mid",
           "realName": "Lee Dae-kwang",
           "nationality": "韩国",
+          "otherNationalities": [
+            "日本"
+          ],
           "photoUrl": "https://static.lolesports.com/players/1769091444387_LCK_BFX_VicLa_F.PNG"
         },
         {
