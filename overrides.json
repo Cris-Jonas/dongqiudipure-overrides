@@ -1,5 +1,5 @@
 {
-  "version": 95,
+  "version": 96,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1076,23 +1076,10 @@
       ],
       "academyPlayers": [
         {
-          "name": "APA",
-          "role": "mid",
-          "nationality": "美国",
-          "photoUrl": "https://static.lolesports.com/players/1769149345623_AME_LCS26S1_C9_APA.png"
-        },
-        {
           "name": "Zven",
           "role": "bottom",
           "nationality": "丹麦",
           "photoUrl": "https://static.lolesports.com/players/1769149577599_AME_LCS26S1_C9_ZVEN.png"
-        },
-        {
-          "name": "Vulcan",
-          "role": "support",
-          "realName": "Philippe Laflamme",
-          "nationality": "加拿大",
-          "photoUrl": "https://static.lolesports.com/players/1769149513772_AME_LCS26S1_C9_VULCAN.png"
         },
         {
           "name": "Tactical",
@@ -1650,6 +1637,21 @@
       ],
       "coaches": []
     },
+    "50096059": {
+      "players": [
+        {
+          "name": "Cryogen",
+          "role": "support",
+          "nationality": "越南",
+          "otherNationalities": [
+            "美国"
+          ],
+          "photoUrl": "https://static.lolesports.com/players/1769149918320_AME_LCS26S1_FLY_CRYOGEN.png"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": []
+    },
     "50096078": {
       "players": [
         {
@@ -1925,7 +1927,10 @@
         {
           "name": "SlowQ",
           "role": "mid",
-          "nationality": "韩国",
+          "nationality": "瑞典",
+          "otherNationalities": [
+            "韩国"
+          ],
           "photoUrl": "https://static.lolesports.com/players/1784888808082_SlowQ-01.png"
         },
         {
@@ -1944,13 +1949,10 @@
           "name": "LIDER",
           "role": "mid",
           "nationality": "挪威",
+          "otherNationalities": [
+            "俄罗斯"
+          ],
           "photoUrl": "https://static.lolesports.com/players/1774652028497_lider.png"
-        },
-        {
-          "name": "Jopa",
-          "role": "bottom",
-          "nationality": "克罗地亚",
-          "photoUrl": "https://static.lolesports.com/players/1784888801912_Jopa-01.png"
         }
       ],
       "academyPlayers": [],
@@ -2276,16 +2278,40 @@
     "50096420": {
       "players": [
         {
-          "name": "Fleshy",
-          "role": "support",
-          "nationality": "土耳其",
-          "photoUrl": "https://static.lolesports.com/players/1784888597989_Fleshy-01.png"
+          "name": "Guti",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769083583495_image6-2026-01-22T130511.010.png"
         },
         {
-          "name": "Humanoid",
-          "role": "mid",
-          "nationality": "捷克",
-          "photoUrl": "https://static.lolesports.com/players/1774651500920_humanoid.png"
+          "name": "Gakgos",
+          "role": "top",
+          "nationality": "土耳其",
+          "photoUrl": "https://static.lolesports.com/players/1769149952615_AME_LCS26S1_FLY_GAKGOS.png"
+        },
+        {
+          "name": "Sheo",
+          "role": "jungle",
+          "nationality": "法国",
+          "photoUrl": "https://static.lolesports.com/players/1784889258942_Sheo-01.png"
+        },
+        {
+          "name": "Jopa",
+          "role": "bottom",
+          "nationality": "克罗地亚",
+          "photoUrl": "https://static.lolesports.com/players/1784888801912_Jopa-01.png"
+        },
+        {
+          "name": "Targamas",
+          "role": "support",
+          "nationality": "比利时"
+        }
+      ],
+      "academyPlayers": [
+        {
+          "name": "Lukezy",
+          "role": "none",
+          "photoUrl": "https://static.lolesports.com/players/download.png"
         },
         {
           "name": "FIESTA",
@@ -2294,17 +2320,16 @@
           "photoUrl": "https://static.lolesports.com/players/1784888585781_Fiesta-01.png"
         },
         {
-          "name": "Guti",
+          "name": "Humanoid",
           "role": "mid",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1769083583495_image6-2026-01-22T130511.010.png"
-        }
-      ],
-      "academyPlayers": [
+          "nationality": "捷克",
+          "photoUrl": "https://static.lolesports.com/players/1774651500920_humanoid.png"
+        },
         {
-          "name": "Lukezy",
-          "role": "none",
-          "photoUrl": "https://static.lolesports.com/players/download.png"
+          "name": "Fleshy",
+          "role": "support",
+          "nationality": "土耳其",
+          "photoUrl": "https://static.lolesports.com/players/1784888597989_Fleshy-01.png"
         }
       ],
       "coaches": []
@@ -2438,12 +2463,6 @@
           "photoUrl": "https://static.lolesports.com/players/1768550915779_Trymbi-01.png"
         },
         {
-          "name": "Sheo",
-          "role": "jungle",
-          "nationality": "法国",
-          "photoUrl": "https://static.lolesports.com/players/1784889258942_Sheo-01.png"
-        },
-        {
           "name": "nuc",
           "role": "mid",
           "nationality": "法国",
@@ -2463,6 +2482,51 @@
           "photoUrl": "https://static.lolesports.com/players/1639647042551_placeholder.png"
         }
       ],
+      "coaches": []
+    },
+    "50098292": {
+      "players": [
+        {
+          "name": "Bwipo",
+          "role": "top",
+          "nationality": "比利时",
+          "otherNationalities": [
+            "巴西"
+          ],
+          "photoUrl": "https://static.lolesports.com/players/1726214520661_FLY_1500x1500_BWIPO_01.png"
+        },
+        {
+          "name": "Oddie",
+          "role": "jungle",
+          "nationality": "秘鲁",
+          "photoUrl": "https://static.lolesports.com/players/1739479089984_ggsdgs5.png"
+        },
+        {
+          "name": "Envy",
+          "role": "mid",
+          "nationality": "巴西",
+          "photoUrl": "https://static.lolesports.com/players/1774567356581_envy.png"
+        },
+        {
+          "name": "Kisee",
+          "role": "mid",
+          "nationality": "澳大利亚",
+          "photoUrl": "https://static.lolesports.com/players/1754037520290_kise.png"
+        },
+        {
+          "name": "Telas",
+          "role": "support",
+          "nationality": "巴西",
+          "photoUrl": "https://static.lolesports.com/players/1717438500900_Telas.png"
+        },
+        {
+          "name": "Brance",
+          "role": "bottom",
+          "nationality": "巴西",
+          "photoUrl": "https://static.lolesports.com/players/1737725848249_image635.png"
+        }
+      ],
+      "academyPlayers": [],
       "coaches": []
     },
     "50118473": {
@@ -2700,8 +2764,32 @@
       "academyPlayers": [],
       "coaches": []
     },
-    "50137488": {
+    "50137468": {
       "players": [
+        {
+          "name": "Gryffinn",
+          "role": "jungle",
+          "nationality": "美国",
+          "otherNationalities": [
+            "越南"
+          ],
+          "photoUrl": "https://static.lolesports.com/players/1769149987501_AME_LCS26S1_FLY_GRYFFINN.png"
+        },
+        {
+          "name": "Massu",
+          "role": "bottom",
+          "nationality": "加拿大",
+          "otherNationalities": [
+            "伊拉克"
+          ],
+          "photoUrl": "https://static.lolesports.com/players/1769150023296_AME_LCS26S1_FLY_MASSU.png"
+        },
+        {
+          "name": "Quad",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769150064862_AME_LCS26S1_FLY_QUAD.png"
+        },
         {
           "name": "Clear",
           "role": "top",
@@ -2709,6 +2797,50 @@
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769091426725_LCK_BFX_Clear_F.png"
         },
+        {
+          "name": "Vulcan",
+          "role": "support",
+          "realName": "Philippe Laflamme",
+          "nationality": "加拿大",
+          "photoUrl": "https://static.lolesports.com/players/1769149513772_AME_LCS26S1_C9_VULCAN.png"
+        }
+      ],
+      "academyPlayers": [
+        {
+          "name": "APA",
+          "role": "support",
+          "nationality": "美国",
+          "photoUrl": "https://static.lolesports.com/players/1769149345623_AME_LCS26S1_C9_APA.png"
+        },
+        {
+          "name": "Bvoy",
+          "role": "bottom",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769150366030_AME_LCS26S1_SR_BVOY.png"
+        },
+        {
+          "name": "Zeyzal",
+          "role": "support",
+          "nationality": "美国",
+          "photoUrl": "https://static.lolesports.com/players/1790204939755_zeyzal.png"
+        },
+        {
+          "name": "Zinie",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769752584631_zinie.png"
+        },
+        {
+          "name": "Fudge",
+          "role": "top",
+          "nationality": "澳大利亚",
+          "photoUrl": "https://static.lolesports.com/players/1769150456468_AME_LCS26S1_SR_FUDGE.png"
+        }
+      ],
+      "coaches": []
+    },
+    "50137488": {
+      "players": [
         {
           "name": "VicLa",
           "role": "mid",
@@ -2969,6 +3101,48 @@
           "photoUrl": "https://assets.sheepesports.com/esports/lol/players/Looki.png"
         }
       ],
+      "coaches": []
+    },
+    "riot:DSG": {
+      "players": [
+        {
+          "name": "Srtty",
+          "role": "top",
+          "nationality": "澳大利亚",
+          "photoUrl": "https://static.lolesports.com/players/1739516062006_ggsdgs4.png"
+        },
+        {
+          "name": "Lyonz",
+          "role": "support",
+          "nationality": "阿根廷",
+          "photoUrl": "https://static.lolesports.com/players/1769149764464_AME_LCS26S1_DSG_LYONZ.png"
+        },
+        {
+          "name": "KryRa",
+          "role": "jungle",
+          "nationality": "加拿大",
+          "photoUrl": "https://static.lolesports.com/players/1675150271520_placeholder.png"
+        },
+        {
+          "name": "Callme",
+          "role": "mid",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1769752706388_callme.png"
+        },
+        {
+          "name": "sajed",
+          "role": "bottom",
+          "nationality": "美国",
+          "photoUrl": "https://static.lolesports.com/players/1769149802626_AME_LCS26S1_DSG_SAJED.png"
+        },
+        {
+          "name": "Contractz",
+          "role": "jungle",
+          "nationality": "美国",
+          "photoUrl": "https://static.lolesports.com/players/1769150425299_AME_LCS26S1_SR_CONTRACTZ.png"
+        }
+      ],
+      "academyPlayers": [],
       "coaches": []
     }
   },
@@ -3357,6 +3531,76 @@
       "role": "bottom",
       "from": "50096038",
       "to": "50096034"
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Gryffinn",
+      "role": "jungle",
+      "from": "50096059",
+      "to": "50137468"
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Massu",
+      "role": "bottom",
+      "from": "50096059",
+      "to": "50137468"
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Quad",
+      "role": "mid",
+      "from": "50096059",
+      "to": "50137468"
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Clear",
+      "role": "top",
+      "from": "50137488",
+      "to": "50137468"
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Vulcan",
+      "role": "support",
+      "from": "50095964",
+      "to": "50137468"
+    },
+    {
+      "date": "2026-12-03",
+      "player": "APA",
+      "role": "support",
+      "from": "50095964",
+      "to": "50137468"
+    },
+    {
+      "date": "2026-12-07",
+      "player": "Contractz",
+      "role": "jungle",
+      "from": "50137468",
+      "to": "riot:DSG"
+    },
+    {
+      "date": "2026-12-15",
+      "player": "Gakgos",
+      "role": "top",
+      "from": "50096059",
+      "to": "50096420"
+    },
+    {
+      "date": "2026-12-18",
+      "player": "Sheo",
+      "role": "jungle",
+      "from": "50097940",
+      "to": "50096420"
+    },
+    {
+      "date": "2026-12-17",
+      "player": "Jopa",
+      "role": "bottom",
+      "from": "50096188",
+      "to": "50096420"
     }
   ]
 }
