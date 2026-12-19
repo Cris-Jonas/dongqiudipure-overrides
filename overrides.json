@@ -1,5 +1,5 @@
 {
-  "version": 89,
+  "version": 90,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -348,6 +348,9 @@
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096193-dark-80c4fd33.png",
       "fullName": "Shenzhen Ninjas In Pyjamas",
       "name": "NIP"
+    },
+    "50096259": {
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096259-dark-6eb3a9c4.webp"
     },
     "50096264": {
       "name": "BLG.J",
@@ -1349,6 +1352,12 @@
           "role": "support",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1775225723214_meiko.png"
+        },
+        {
+          "name": "Elk",
+          "role": "bottom",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768347950403_elk.png"
         }
       ],
       "academyPlayers": [
@@ -2397,6 +2406,42 @@
       ],
       "coaches": []
     },
+    "50118473": {
+      "players": [
+        {
+          "name": "Xiaohao",
+          "role": "jungle",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349300073_xiaohao.png"
+        },
+        {
+          "name": "Zika",
+          "role": "top",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349506258_zika.png"
+        },
+        {
+          "name": "Xiaohu",
+          "role": "mid",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349320124_xiaohu.png"
+        },
+        {
+          "name": "Jwei",
+          "role": "support",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348478468_jwei.png"
+        },
+        {
+          "name": "Moham",
+          "role": "support",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1768348738615_moham.png"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": []
+    },
     "50119587": {
       "players": [
         {
@@ -3134,6 +3179,13 @@
       "role": "mid",
       "from": "50096404",
       "to": "50096259"
+    },
+    {
+      "date": "2026-12-19",
+      "player": "Elk",
+      "role": "bottom",
+      "from": "50118473",
+      "to": "50095976"
     }
   ]
 }
