@@ -1,5 +1,5 @@
 {
-  "version": 97,
+  "version": 98,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -3029,6 +3029,16 @@
         {
           "name": "charlotte",
           "role": "mid",
+          "nationality": "中国"
+        },
+        {
+          "name": "Juice",
+          "role": "top",
+          "nationality": "中国"
+        },
+        {
+          "name": "Starry",
+          "role": "bottom",
           "nationality": "中国"
         }
       ],
