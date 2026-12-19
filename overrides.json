@@ -1,5 +1,5 @@
 {
-  "version": 90,
+  "version": 91,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -560,6 +560,9 @@
         }
       ]
     },
+    "50097979": {
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50097979-63c5830a.webp"
+    },
     "50097985": {
       "name": "LOUD"
     },
@@ -635,6 +638,11 @@
           "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50124413-bf939521.webp"
         }
       ]
+    },
+    "50124627": {
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50124627-76f368bf.webp",
+      "status": "exited",
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50124627-dark-eb0e4277.webp"
     },
     "50127400": {
       "country": "巴西"
