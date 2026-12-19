@@ -1,5 +1,5 @@
 {
-  "version": 96,
+  "version": 97,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1362,6 +1362,12 @@
           "name": "chesterbb",
           "role": "bottom",
           "nationality": "中国"
+        },
+        {
+          "name": "Zika",
+          "role": "top",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349506258_zika.png"
         }
       ],
       "academyPlayers": [
@@ -1372,7 +1378,14 @@
           "photoUrl": "https://static.lolesports.com/players/1768347811166_assum.png"
         }
       ],
-      "coaches": []
+      "coaches": [
+        {
+          "name": "BigWei",
+          "role": "coach",
+          "realName": "Fu Chien-wei",
+          "nationality": "中国台湾"
+        }
+      ]
     },
     "50095977": {
       "players": [
@@ -1841,11 +1854,6 @@
           "name": "MingZhe",
           "role": "coach",
           "realName": "Zhang Yu"
-        },
-        {
-          "name": "BigWei",
-          "role": "coach",
-          "realName": "Fu Chien-wei"
         },
         {
           "name": "Pewpew",
@@ -2536,12 +2544,6 @@
           "role": "jungle",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768349300073_xiaohao.png"
-        },
-        {
-          "name": "Zika",
-          "role": "top",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768349506258_zika.png"
         },
         {
           "name": "Xiaohu",
@@ -3601,6 +3603,20 @@
       "role": "bottom",
       "from": "50096188",
       "to": "50096420"
+    },
+    {
+      "date": "2026-12-19",
+      "player": "BigWei",
+      "role": "coach",
+      "from": "50096137",
+      "to": "50095976"
+    },
+    {
+      "date": "2026-12-19",
+      "player": "Zika",
+      "role": "top",
+      "from": "50118473",
+      "to": "50095976"
     }
   ]
 }
