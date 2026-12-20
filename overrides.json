@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -669,7 +669,18 @@
     },
     "50137165": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50137165.png",
-      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50137165-dark.png"
+      "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50137165-dark.png",
+      "history": [
+        {
+          "name": "XL",
+          "start": "2015-12-17",
+          "end": "2023-12-14",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50137165-0e387546.webp",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50137165-dark-fdd96396.webp",
+          "teamId": "50096192",
+          "merged": true
+        }
+      ]
     },
     "50137468": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50137468-dark-ec877e6b.webp"
@@ -2573,6 +2584,11 @@
           "role": "bottom",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768348104959_gala.png"
+        },
+        {
+          "name": "Ming",
+          "role": "support",
+          "nationality": "中国"
         }
       ],
       "academyPlayers": [],
