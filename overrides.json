@@ -1,5 +1,5 @@
 {
-  "version": 99,
+  "version": 100,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -895,22 +895,10 @@
           "photoUrl": "https://static.lolesports.com/players/1768347844999_bulldog.png"
         },
         {
-          "name": "Leave",
-          "role": "bottom",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1772232334521_leave-Photoroom.png"
-        },
-        {
           "name": "Parukia",
           "role": "support",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768348863818_parukia.png"
-        },
-        {
-          "name": "Zdz",
-          "role": "top",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1772232892468_zdz-Photoroom.png"
         }
       ],
       "academyPlayers": [
@@ -1306,16 +1294,20 @@
           "realName": "Li Xuanjun",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768348080942_flandre.png"
-        }
-      ],
-      "academyPlayers": [
+        },
         {
-          "name": "Wenbo",
-          "role": "top",
-          "realName": "Yang Wenbo",
+          "name": "Diable",
+          "role": "bottom",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1778842694156_LCK_NS_Diable_F.PNG"
+        },
+        {
+          "name": "lingyo",
+          "role": "mid",
           "nationality": "中国"
         }
       ],
+      "academyPlayers": [],
       "coaches": [
         {
           "name": "Daeny",
@@ -1336,6 +1328,54 @@
           "nationality": "中国台湾"
         }
       ]
+    },
+    "50095975": {
+      "players": [
+        {
+          "name": "Crisp",
+          "role": "support",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1753285845967_image6216.png"
+        },
+        {
+          "name": "Heng",
+          "role": "jungle",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348231639_heng.png"
+        },
+        {
+          "name": "Shaoye",
+          "role": "bottom",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1772232629920_shaoye.png"
+        },
+        {
+          "name": "Tangyuan",
+          "role": "mid",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349168321_tangyuan.png"
+        },
+        {
+          "name": "Burdol",
+          "role": "top",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1775225525681_burdol.png"
+        },
+        {
+          "name": "Photic",
+          "role": "bottom",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348885435_photic.png"
+        },
+        {
+          "name": "Weiwei",
+          "role": "jungle",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1753283383859_image675.png"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": []
     },
     "50095976": {
       "players": [
@@ -1429,6 +1469,29 @@
           "role": "jungle",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768348759598_monki.png"
+        },
+        {
+          "name": "Wenbo",
+          "role": "top",
+          "realName": "Yang Wenbo",
+          "nationality": "中国"
+        },
+        {
+          "name": "Care",
+          "role": "mid",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768347863404_care.png"
+        },
+        {
+          "name": "Leave",
+          "role": "bottom",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1772232334521_leave-Photoroom.png"
+        },
+        {
+          "name": "Yxl",
+          "role": "mid",
+          "nationality": "中国"
         }
       ],
       "academyPlayers": [
@@ -1441,6 +1504,11 @@
       ],
       "coaches": []
     },
+    "50095981": {
+      "players": [],
+      "academyPlayers": [],
+      "coaches": []
+    },
     "50095983": {
       "players": [
         {
@@ -1448,12 +1516,6 @@
           "role": "support",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768349425414_ycx.png"
-        },
-        {
-          "name": "Weiwei",
-          "role": "jungle",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1753283383859_image675.png"
         },
         {
           "name": "MISSING",
@@ -1481,6 +1543,22 @@
           "role": "jungle",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1768347904257_croco.png"
+        },
+        {
+          "name": "xiaofang",
+          "role": "jungle",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1753282860904_image6311.png"
+        },
+        {
+          "name": "hanghang",
+          "role": "support",
+          "nationality": "中国"
+        },
+        {
+          "name": "TheHank",
+          "role": "support",
+          "nationality": "中国"
         }
       ],
       "academyPlayers": [
@@ -1518,22 +1596,14 @@
           "realName": "Lee Seung-yong",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1768349186102_tarzan.png"
-        }
-      ],
-      "academyPlayers": [
-        {
-          "name": "xiaofang",
-          "role": "jungle",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1753282860904_image6311.png"
         },
         {
-          "name": "Angel",
-          "role": "mid",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768347791801_angel.png"
+          "name": "YiNova",
+          "role": "top",
+          "nationality": "中国"
         }
       ],
+      "academyPlayers": [],
       "coaches": []
     },
     "50096034": {
@@ -1632,6 +1702,11 @@
           "role": "jungle",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768348442737_junhao.png"
+        },
+        {
+          "name": "XBY",
+          "role": "jungle",
+          "nationality": "中国"
         }
       ],
       "academyPlayers": [
@@ -1652,11 +1727,6 @@
           "role": "bottom",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768348354504_jackeylove.png"
-        },
-        {
-          "name": "XBY",
-          "role": "jungle",
-          "nationality": "中国"
         }
       ],
       "coaches": []
@@ -1857,6 +1927,11 @@
           "realName": "Chen Chen",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1775225499864_breathe.png"
+        },
+        {
+          "name": "Liangz",
+          "role": "bottom",
+          "nationality": "中国"
         }
       ],
       "academyPlayers": [],
@@ -1980,28 +2055,10 @@
     "50096193": {
       "players": [
         {
-          "name": "Photic",
-          "role": "bottom",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768348885435_photic.png"
-        },
-        {
           "name": "HOYA",
           "role": "top",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1768348332479_hoya.png"
-        },
-        {
-          "name": "Care",
-          "role": "mid",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768347863404_care.png"
-        },
-        {
-          "name": "Guwon",
-          "role": "jungle",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1768348142810_guwon.png"
         }
       ],
       "academyPlayers": [],
@@ -2115,12 +2172,6 @@
           "role": "top",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769088303035_LCK_NS_Kingen_F.PNG"
-        },
-        {
-          "name": "Diable",
-          "role": "bottom",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1778842694156_LCK_NS_Diable_F.PNG"
         },
         {
           "name": "Pyosik",
@@ -2408,6 +2459,27 @@
           "role": "support",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768347992987_feather.png"
+        },
+        {
+          "name": "Angel",
+          "role": "mid",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768347791801_angel.png"
+        },
+        {
+          "name": "ZiYe",
+          "role": "support",
+          "nationality": "中国"
+        },
+        {
+          "name": "Beichuan",
+          "role": "jungle",
+          "nationality": "中国"
+        },
+        {
+          "name": "hui",
+          "role": "top",
+          "nationality": "中国"
         }
       ],
       "academyPlayers": [],
@@ -2548,6 +2620,52 @@
       "academyPlayers": [],
       "coaches": []
     },
+    "50106368": {
+      "players": [
+        {
+          "name": "Saber",
+          "role": "mid",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348992461_saber.png"
+        },
+        {
+          "name": "Xiaoxia",
+          "role": "support",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349338912_xiaoxia.png"
+        },
+        {
+          "name": "re0",
+          "role": "jungle",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348909352_re0.png"
+        },
+        {
+          "name": "Zdz",
+          "role": "top",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1772232892468_zdz-Photoroom.png"
+        },
+        {
+          "name": "Jwei",
+          "role": "support",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348478468_jwei.png"
+        },
+        {
+          "name": "LP",
+          "role": "bottom",
+          "nationality": "中国"
+        },
+        {
+          "name": "Coward",
+          "role": "jungle",
+          "nationality": "中国"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": []
+    },
     "50118473": {
       "players": [
         {
@@ -2561,12 +2679,6 @@
           "role": "mid",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768349320124_xiaohu.png"
-        },
-        {
-          "name": "Jwei",
-          "role": "support",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768348478468_jwei.png"
         },
         {
           "name": "Moham",
@@ -2589,6 +2701,12 @@
           "name": "Ming",
           "role": "support",
           "nationality": "中国"
+        },
+        {
+          "name": "Guwon",
+          "role": "jungle",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1768348142810_guwon.png"
         }
       ],
       "academyPlayers": [],
@@ -3055,7 +3173,8 @@
         {
           "name": "Starry",
           "role": "bottom",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349148844_starry.png"
         }
       ],
       "academyPlayers": [],
@@ -3643,6 +3762,97 @@
       "role": "top",
       "from": "50118473",
       "to": "50095976"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Diable",
+      "role": "bottom",
+      "from": "50096404",
+      "to": "50095971"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Wenbo",
+      "role": "top",
+      "from": "50095971",
+      "to": "50095977"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Photic",
+      "role": "bottom",
+      "from": "50096193",
+      "to": "50095975"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Care",
+      "role": "mid",
+      "from": "50096193",
+      "to": "50095977"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Guwon",
+      "role": "jungle",
+      "from": "50096193",
+      "to": "50118473"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Weiwei",
+      "role": "jungle",
+      "from": "50095983",
+      "to": "50095975"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Angel",
+      "role": "mid",
+      "from": "50095984",
+      "to": "50097761"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "xiaofang",
+      "role": "jungle",
+      "from": "50095984",
+      "to": "50095983"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "re0",
+      "role": "jungle",
+      "from": "50095981",
+      "to": "50106368"
+    },
+    {
+      "date": "2026-12-19",
+      "player": "Starry",
+      "role": "bottom",
+      "from": "50095981",
+      "to": "riot:TE"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Leave",
+      "role": "bottom",
+      "from": "50082583",
+      "to": "50095977"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Zdz",
+      "role": "top",
+      "from": "50082583",
+      "to": "50106368"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Jwei",
+      "role": "support",
+      "from": "50118473",
+      "to": "50106368"
     }
   ]
 }
