@@ -1,5 +1,5 @@
 {
-  "version": 104,
+  "version": 105,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -140,6 +140,9 @@
           "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50095975-6cdd8b84.webp"
         }
       ]
+    },
+    "50095981": {
+      "status": "exited"
     },
     "50095983": {
       "history": [
@@ -348,7 +351,8 @@
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096193-2b145cb5.png",
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096193-dark-80c4fd33.png",
       "fullName": "Shenzhen Ninjas In Pyjamas",
-      "name": "NIP"
+      "name": "NIP",
+      "status": "exited"
     },
     "50096259": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096259-dark-6eb3a9c4.webp"
