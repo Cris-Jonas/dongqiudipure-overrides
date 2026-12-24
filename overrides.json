@@ -1,5 +1,5 @@
 {
-  "version": 116,
+  "version": 117,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1369,18 +1369,6 @@
           "photoUrl": "https://static.lolesports.com/players/1753285845967_image6216.png"
         },
         {
-          "name": "Heng",
-          "role": "jungle",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768348231639_heng.png"
-        },
-        {
-          "name": "Shaoye",
-          "role": "bottom",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1772232629920_shaoye.png"
-        },
-        {
           "name": "Tangyuan",
           "role": "mid",
           "nationality": "中国",
@@ -1405,7 +1393,20 @@
           "photoUrl": "https://static.lolesports.com/players/1753283383859_image675.png"
         }
       ],
-      "academyPlayers": [],
+      "academyPlayers": [
+        {
+          "name": "Heng",
+          "role": "jungle",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768348231639_heng.png"
+        },
+        {
+          "name": "Shaoye",
+          "role": "bottom",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1772232629920_shaoye.png"
+        }
+      ],
       "coaches": []
     },
     "50095976": {
@@ -1911,30 +1912,35 @@
         {
           "name": "ShowMaker",
           "role": "mid",
+          "realName": "Heo Su",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1778842721951_LCK_DK_Showmaker_F.png"
         },
         {
           "name": "Smash",
           "role": "bottom",
+          "realName": "Sin Geum-jae",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1778842749985_LCK_DK_Smash_F.PNG"
         },
         {
           "name": "Doran",
           "role": "top",
+          "realName": "Choi Hyeon-jun",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769087520664_LCK_T1_Doran_F.PNG"
         },
         {
           "name": "Kanavi",
           "role": "jungle",
+          "realName": "Seo Ji-hyeok",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769089425886_LCK_HLE_Kanavi_F.PNG"
         },
         {
           "name": "Delight",
           "role": "support",
+          "realName": "Yu Hwan-jung",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769089417110_LCK_HLE_Delight_F.PNG"
         }
@@ -4804,6 +4810,97 @@
       "role": "jungle",
       "from": "50095983",
       "to": "50095977"
+    },
+    {
+      "date": "2019-12-04",
+      "player": "Doran",
+      "role": "top",
+      "from": "riot:GRF",
+      "to": "50090229"
+    },
+    {
+      "date": "2020-11-24",
+      "player": "Doran",
+      "role": "top",
+      "from": "50090229",
+      "to": "50096412"
+    },
+    {
+      "date": "2021-11-23",
+      "player": "Doran",
+      "role": "top",
+      "from": "50096412",
+      "to": "50095968"
+    },
+    {
+      "date": "2023-11-24",
+      "player": "Doran",
+      "role": "top",
+      "from": "50095968",
+      "to": "50095967"
+    },
+    {
+      "date": "2024-11-19",
+      "player": "Doran",
+      "role": "top",
+      "from": "50095967",
+      "to": "50096406"
+    },
+    {
+      "date": "2019-05-23",
+      "player": "Kanavi",
+      "role": "jungle",
+      "from": "riot:GRF",
+      "to": "50095984"
+    },
+    {
+      "date": "2024-12-10",
+      "player": "Kanavi",
+      "role": "jungle",
+      "from": "50095984",
+      "to": "50096050"
+    },
+    {
+      "date": "2025-11-23",
+      "player": "Kanavi",
+      "role": "jungle",
+      "from": "50096050",
+      "to": "50095967"
+    },
+    {
+      "date": "2020-09-06",
+      "player": "Delight",
+      "role": "support",
+      "from": "50095968",
+      "to": "50096406"
+    },
+    {
+      "date": "2020-12-04",
+      "player": "Delight",
+      "role": "support",
+      "from": "50096406",
+      "to": "50096259"
+    },
+    {
+      "date": "2022-11-23",
+      "player": "Delight",
+      "role": "support",
+      "from": "50096259",
+      "to": "50095968"
+    },
+    {
+      "date": "2023-11-22",
+      "player": "Delight",
+      "role": "support",
+      "from": "50095968",
+      "to": "50095967"
+    },
+    {
+      "date": "2025-11-21",
+      "player": "Smash",
+      "role": "bottom",
+      "from": "50096406",
+      "to": "50096114"
     }
   ]
 }
