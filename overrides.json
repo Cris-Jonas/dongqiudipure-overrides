@@ -1,5 +1,5 @@
 {
-  "version": 118,
+  "version": 119,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1545,12 +1545,6 @@
     },
     "50095983": {
       "players": [
-        {
-          "name": "Ycx",
-          "role": "support",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768349425414_ycx.png"
-        },
         {
           "name": "MISSING",
           "role": "support",
@@ -3464,6 +3458,37 @@
       ],
       "academyPlayers": [],
       "coaches": []
+    },
+    "riot:XLG": {
+      "players": [
+        {
+          "name": "Ycx",
+          "role": "support",
+          "realName": "Zhao Wenhao",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768349425414_ycx.png"
+        },
+        {
+          "name": "Hery",
+          "role": "top",
+          "realName": "Wang Heyong",
+          "nationality": "中国"
+        },
+        {
+          "name": "Renard",
+          "role": "mid",
+          "realName": "Zhang Xingche",
+          "nationality": "中国"
+        },
+        {
+          "name": "climber",
+          "role": "jungle",
+          "realName": "Wu Hongtao",
+          "nationality": "中国"
+        }
+      ],
+      "academyPlayers": [],
+      "coaches": []
     }
   },
   "transfers": [
@@ -4943,6 +4968,111 @@
       "role": "jungle",
       "from": "50096114",
       "to": "50148205"
+    },
+    {
+      "date": "2026-12-24",
+      "player": "Ycx",
+      "role": "support",
+      "from": "50095983",
+      "to": "riot:XLG"
+    },
+    {
+      "date": "2021-12-17",
+      "player": "climber",
+      "role": "jungle",
+      "from": "50096264",
+      "to": "50096193"
+    },
+    {
+      "date": "2024-01-28",
+      "player": "climber",
+      "role": "jungle",
+      "from": "50096193",
+      "to": "50095975"
+    },
+    {
+      "date": "2026-03-23",
+      "player": "climber",
+      "role": "jungle",
+      "from": "50095975",
+      "to": "50106368"
+    },
+    {
+      "date": "2026-12-24",
+      "player": "climber",
+      "role": "jungle",
+      "from": "50106368",
+      "to": "riot:XLG"
+    },
+    {
+      "date": "2025-01-13",
+      "player": "Renard",
+      "role": "mid",
+      "from": "50082583",
+      "to": "50096137"
+    },
+    {
+      "date": "2025-12-11",
+      "player": "Renard",
+      "role": "mid",
+      "from": "50096137",
+      "to": "50095976"
+    },
+    {
+      "date": "2026-12-24",
+      "player": "Renard",
+      "role": "mid",
+      "from": "50106368",
+      "to": "riot:XLG"
+    },
+    {
+      "date": "2021-06-03",
+      "player": "Hery",
+      "role": "top",
+      "from": "50082583",
+      "to": "50106368"
+    },
+    {
+      "date": "2023-12-12",
+      "player": "Hery",
+      "role": "top",
+      "from": "50106368",
+      "to": "50096137"
+    },
+    {
+      "date": "2024-06-10",
+      "player": "Hery",
+      "role": "top",
+      "from": "50096137",
+      "to": "50095981"
+    },
+    {
+      "date": "2026-12-24",
+      "player": "Hery",
+      "role": "top",
+      "from": "50095981",
+      "to": "riot:XLG"
+    },
+    {
+      "date": "2024-01-28",
+      "player": "Ycx",
+      "role": "support",
+      "from": "50096193",
+      "to": "50082583"
+    },
+    {
+      "date": "2024-12-12",
+      "player": "Ycx",
+      "role": "support",
+      "from": "50082583",
+      "to": "50095975"
+    },
+    {
+      "date": "2026-11-08",
+      "player": "Renard",
+      "role": "mid",
+      "from": "50095976",
+      "to": "50106368"
     }
   ]
 }
