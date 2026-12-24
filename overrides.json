@@ -1,5 +1,5 @@
 {
-  "version": 119,
+  "version": 120,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -5073,6 +5073,97 @@
       "role": "mid",
       "from": "50095976",
       "to": "50106368"
+    },
+    {
+      "date": "2016-03-23",
+      "player": "Scout",
+      "role": "mid",
+      "from": "50096406",
+      "to": "50082583"
+    },
+    {
+      "date": "2022-12-29",
+      "player": "Scout",
+      "role": "mid",
+      "from": "50082583",
+      "to": "50095983"
+    },
+    {
+      "date": "2024-12-08",
+      "player": "Scout",
+      "role": "mid",
+      "from": "50095983",
+      "to": "50095984"
+    },
+    {
+      "date": "2025-11-21",
+      "player": "Scout",
+      "role": "mid",
+      "from": "50095984",
+      "to": "50096404"
+    },
+    {
+      "date": "2020-05-17",
+      "player": "Viper",
+      "role": "bottom",
+      "from": "riot:GRF",
+      "to": "50095967"
+    },
+    {
+      "date": "2020-12-16",
+      "player": "Viper",
+      "role": "bottom",
+      "from": "50095967",
+      "to": "50082583"
+    },
+    {
+      "date": "2022-11-22",
+      "player": "Viper",
+      "role": "bottom",
+      "from": "50082583",
+      "to": "50095967"
+    },
+    {
+      "date": "2025-12-01",
+      "player": "Viper",
+      "role": "bottom",
+      "from": "50095967",
+      "to": "50095971"
+    },
+    {
+      "date": "2022-12-08",
+      "player": "Duro",
+      "role": "support",
+      "from": "50137488",
+      "to": "50095967"
+    },
+    {
+      "date": "2023-11-24",
+      "player": "Duro",
+      "role": "support",
+      "from": "50095967",
+      "to": "50137488"
+    },
+    {
+      "date": "2024-11-20",
+      "player": "Duro",
+      "role": "support",
+      "from": "50137488",
+      "to": "50095968"
+    },
+    {
+      "date": "2022-04-30",
+      "player": "Haetae",
+      "role": "top",
+      "from": "50148205",
+      "to": "50095967"
+    },
+    {
+      "date": "2024-11-28",
+      "player": "Haetae",
+      "role": "top",
+      "from": "50095967",
+      "to": "50096406"
     }
   ]
 }
