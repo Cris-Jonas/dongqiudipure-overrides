@@ -1,5 +1,5 @@
 {
-  "version": 125,
+  "version": 126,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -30,7 +30,7 @@
         },
         {
           "name": "LZ",
-          "start": "2026-01-03",
+          "start": "2016-01-03",
           "end": "2018-01-07",
           "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50090229-7c09a10e.webp"
         }
