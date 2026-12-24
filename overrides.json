@@ -1,5 +1,5 @@
 {
-  "version": 107,
+  "version": 108,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -4080,6 +4080,125 @@
       "role": "mid",
       "from": "50090229",
       "to": "50095967"
+    },
+    {
+      "date": "2022-11-22",
+      "player": "Kiin",
+      "role": "top",
+      "from": "50148205",
+      "to": "50096412"
+    },
+    {
+      "date": "2023-11-29",
+      "player": "Kiin",
+      "role": "top",
+      "from": "50096412",
+      "to": "50095968"
+    },
+    {
+      "date": "2023-11-29",
+      "player": "Canyon",
+      "role": "jungle",
+      "from": "50096114",
+      "to": "50095968"
+    },
+    {
+      "date": "2024-11-25",
+      "player": "Career",
+      "role": "support",
+      "from": "50090229",
+      "to": "50137488"
+    },
+    {
+      "date": "2025-11-21",
+      "player": "Career",
+      "role": "support",
+      "from": "50137488",
+      "to": "50096114"
+    },
+    {
+      "date": "2021-12-14",
+      "player": "Bin",
+      "role": "top",
+      "from": "50118473",
+      "to": "50096405"
+    },
+    {
+      "date": "2022-06-01",
+      "player": "Bin",
+      "role": "top",
+      "from": "50096405",
+      "to": "50095971"
+    },
+    {
+      "date": "2018-11-20",
+      "player": "Knight",
+      "role": "mid",
+      "from": "50118473",
+      "to": "50096050"
+    },
+    {
+      "date": "2022-12-09",
+      "player": "Knight",
+      "role": "mid",
+      "from": "50096050",
+      "to": "50095984"
+    },
+    {
+      "date": "2023-12-12",
+      "player": "Knight",
+      "role": "mid",
+      "from": "50095984",
+      "to": "50095971"
+    },
+    {
+      "date": "2022-12-15",
+      "player": "ON",
+      "role": "support",
+      "from": "50118473",
+      "to": "50095971"
+    },
+    {
+      "date": "2022-12-15",
+      "player": "Xun",
+      "role": "jungle",
+      "from": "50095976",
+      "to": "50095971"
+    },
+    {
+      "date": "2024-12-09",
+      "player": "Xun",
+      "role": "jungle",
+      "from": "50095971",
+      "to": "50095984"
+    },
+    {
+      "date": "2025-12-01",
+      "player": "Xun",
+      "role": "jungle",
+      "from": "50095984",
+      "to": "50095971"
+    },
+    {
+      "date": "2026-04-30",
+      "player": "Diable",
+      "role": "bottom",
+      "from": "50137488",
+      "to": "50096404"
+    },
+    {
+      "date": "2025-12-10",
+      "player": "Keshi",
+      "role": "top",
+      "from": "50096264",
+      "to": "50097761"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Sanling",
+      "role": "mid",
+      "from": "50096264",
+      "to": "50095971"
     }
   ]
 }
