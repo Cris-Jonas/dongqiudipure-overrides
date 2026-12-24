@@ -1,5 +1,5 @@
 {
-  "version": 112,
+  "version": 113,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -792,6 +792,13 @@
       "fullName": "Xi Lai Gaming",
       "country": "中国",
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/riot-XLG-aa4d0e98.png"
+    },
+    "riot:GRF": {
+      "name": "GRF",
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/riot-GRF-1d95d713.webp",
+      "fullName": "Griffin",
+      "country": "韩国",
+      "status": "exited"
     }
   },
   "players": {
