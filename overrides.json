@@ -1,5 +1,5 @@
 {
-  "version": 123,
+  "version": 124,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -2734,6 +2734,9 @@
           "role": "bottom",
           "realName": "Kim Yu-jun",
           "nationality": "韩国",
+          "otherNationalities": [
+            "意大利"
+          ],
           "photoUrl": "https://static.lolesports.com/players/1769083165855_image6-2026-01-22T125855.379.png"
         },
         {
@@ -7003,6 +7006,524 @@
       "role": "support",
       "from": "50095981",
       "to": "50118473"
+    },
+    {
+      "date": "2021-12-14",
+      "player": "MISSING",
+      "role": "support",
+      "from": "50095977",
+      "to": "50095984"
+    },
+    {
+      "date": "2025-12-08",
+      "player": "MISSING",
+      "role": "support",
+      "from": "50095984",
+      "to": "50095983"
+    },
+    {
+      "date": "2023-05-24",
+      "player": "1xn",
+      "role": "bottom",
+      "from": "50095984",
+      "to": "50097761"
+    },
+    {
+      "date": "2025-12-08",
+      "player": "1xn",
+      "role": "bottom",
+      "from": "50097761",
+      "to": "50095983"
+    },
+    {
+      "date": "2024-12-10",
+      "player": "sheer",
+      "role": "top",
+      "from": "50095984",
+      "to": "50096135"
+    },
+    {
+      "date": "2025-12-06",
+      "player": "sheer",
+      "role": "top",
+      "from": "50096135",
+      "to": "50095983"
+    },
+    {
+      "date": "2020-11-20",
+      "player": "Croco",
+      "role": "jungle",
+      "from": "50096259",
+      "to": "50137488"
+    },
+    {
+      "date": "2022-12-03",
+      "player": "Croco",
+      "role": "jungle",
+      "from": "50137488",
+      "to": "50090229"
+    },
+    {
+      "date": "2023-12-12",
+      "player": "Croco",
+      "role": "jungle",
+      "from": "50090229",
+      "to": "50096137"
+    },
+    {
+      "date": "2025-04-01",
+      "player": "Croco",
+      "role": "jungle",
+      "from": "50096137",
+      "to": "50096259"
+    },
+    {
+      "date": "2025-12-09",
+      "player": "Croco",
+      "role": "jungle",
+      "from": "50096259",
+      "to": "50095983"
+    },
+    {
+      "date": "2023-12-14",
+      "player": "xiaofang",
+      "role": "jungle",
+      "from": "50096050",
+      "to": "50095981"
+    },
+    {
+      "date": "2025-01-13",
+      "player": "xiaofang",
+      "role": "jungle",
+      "from": "50095981",
+      "to": "50096050"
+    },
+    {
+      "date": "2025-04-19",
+      "player": "xiaofang",
+      "role": "jungle",
+      "from": "50096050",
+      "to": "50095983"
+    },
+    {
+      "date": "2026-08-11",
+      "player": "xiaofang",
+      "role": "jungle",
+      "from": "50095983",
+      "to": "50095984"
+    },
+    {
+      "date": "2025-11-17",
+      "player": "hanghang",
+      "role": "support",
+      "from": "50096135",
+      "to": "50096050"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "hanghang",
+      "role": "support",
+      "from": "50096050",
+      "to": "50095983"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "TheHank",
+      "role": "support",
+      "from": "50096264",
+      "to": "50095983"
+    },
+    {
+      "date": "2026-04-29",
+      "player": "TheHank",
+      "role": "support",
+      "from": "50096264",
+      "to": "50118473"
+    },
+    {
+      "date": "2026-08-25",
+      "player": "TheHank",
+      "role": "support",
+      "from": "50118473",
+      "to": "50096264"
+    },
+    {
+      "date": "2026-04-30",
+      "player": "Nia",
+      "role": "mid",
+      "from": "50096050",
+      "to": "50095976"
+    },
+    {
+      "date": "2026-07-20",
+      "player": "Nia",
+      "role": "mid",
+      "from": "50095976",
+      "to": "50095983"
+    },
+    {
+      "date": "2025-03-23",
+      "player": "Xiaoxia",
+      "role": "support",
+      "from": "50096264",
+      "to": "50106368"
+    },
+    {
+      "date": "2021-07-04",
+      "player": "Zdz",
+      "role": "top",
+      "from": "50097932",
+      "to": "50096137"
+    },
+    {
+      "date": "2023-12-12",
+      "player": "Zdz",
+      "role": "top",
+      "from": "50096137",
+      "to": "50118473"
+    },
+    {
+      "date": "2024-05-21",
+      "player": "Zdz",
+      "role": "top",
+      "from": "50118473",
+      "to": "50096405"
+    },
+    {
+      "date": "2024-07-08",
+      "player": "Zdz",
+      "role": "top",
+      "from": "50096405",
+      "to": "50096135"
+    },
+    {
+      "date": "2024-12-12",
+      "player": "Zdz",
+      "role": "top",
+      "from": "50096135",
+      "to": "50082583"
+    },
+    {
+      "date": "2023-12-14",
+      "player": "Jwei",
+      "role": "support",
+      "from": "50096264",
+      "to": "50106368"
+    },
+    {
+      "date": "2024-05-21",
+      "player": "Jwei",
+      "role": "support",
+      "from": "50106368",
+      "to": "50097932"
+    },
+    {
+      "date": "2024-12-10",
+      "player": "Jwei",
+      "role": "support",
+      "from": "50097932",
+      "to": "50096135"
+    },
+    {
+      "date": "2025-12-11",
+      "player": "Jwei",
+      "role": "support",
+      "from": "50096135",
+      "to": "50095976"
+    },
+    {
+      "date": "2026-04-09",
+      "player": "Jwei",
+      "role": "support",
+      "from": "50095976",
+      "to": "50082583"
+    },
+    {
+      "date": "2026-07-22",
+      "player": "Jwei",
+      "role": "support",
+      "from": "50082583",
+      "to": "50118473"
+    },
+    {
+      "date": "2023-05-24",
+      "player": "LP",
+      "role": "bottom",
+      "from": "50095983",
+      "to": "50096405"
+    },
+    {
+      "date": "2024-05-21",
+      "player": "LP",
+      "role": "bottom",
+      "from": "50096405",
+      "to": "50095977"
+    },
+    {
+      "date": "2025-04-06",
+      "player": "LP",
+      "role": "bottom",
+      "from": "50095977",
+      "to": "50095983"
+    },
+    {
+      "date": "2026-12-21",
+      "player": "LP",
+      "role": "bottom",
+      "from": "50095983",
+      "to": "50106368"
+    },
+    {
+      "date": "2025-01-13",
+      "player": "Coward",
+      "role": "jungle",
+      "from": "50082583",
+      "to": "50096137"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Coward",
+      "role": "jungle",
+      "from": "50096137",
+      "to": "50106368"
+    },
+    {
+      "date": "2020-11-18",
+      "player": "Keria",
+      "role": "support",
+      "from": "50090229",
+      "to": "50096406"
+    },
+    {
+      "date": "2024-12-07",
+      "player": "Peyz",
+      "role": "bottom",
+      "from": "50095968",
+      "to": "50095984"
+    },
+    {
+      "date": "2025-11-19",
+      "player": "Peyz",
+      "role": "bottom",
+      "from": "50095984",
+      "to": "50096406"
+    },
+    {
+      "date": "2024-11-20",
+      "player": "Zeus",
+      "role": "top",
+      "from": "50096406",
+      "to": "50095967"
+    },
+    {
+      "date": "2023-06-25",
+      "player": "Cypher",
+      "role": "bottom",
+      "from": "50137488",
+      "to": "50096406"
+    },
+    {
+      "date": "2022-11-22",
+      "player": "Taeyoon",
+      "role": "bottom",
+      "from": "50090229",
+      "to": "50148205"
+    },
+    {
+      "date": "2024-12-12",
+      "player": "Taeyoon",
+      "role": "bottom",
+      "from": "50148205",
+      "to": "50095977"
+    },
+    {
+      "date": "2025-11-19",
+      "player": "Taeyoon",
+      "role": "bottom",
+      "from": "50095977",
+      "to": "50096404"
+    },
+    {
+      "date": "2026-04-30",
+      "player": "Taeyoon",
+      "role": "bottom",
+      "from": "50096404",
+      "to": "50137488"
+    },
+    {
+      "date": "2023-12-07",
+      "player": "Raptor",
+      "role": "jungle",
+      "from": "50096412",
+      "to": "50137488"
+    },
+    {
+      "date": "2020-11-29",
+      "player": "Kellin",
+      "role": "support",
+      "from": "50095968",
+      "to": "50096404"
+    },
+    {
+      "date": "2021-12-01",
+      "player": "Kellin",
+      "role": "support",
+      "from": "50096404",
+      "to": "50096114"
+    },
+    {
+      "date": "2024-11-21",
+      "player": "Kellin",
+      "role": "support",
+      "from": "50096114",
+      "to": "50137488"
+    },
+    {
+      "date": "2018-11-26",
+      "player": "Bdd",
+      "role": "mid",
+      "from": "50090229",
+      "to": "50096412"
+    },
+    {
+      "date": "2019-11-20",
+      "player": "Bdd",
+      "role": "mid",
+      "from": "50096412",
+      "to": "50095968"
+    },
+    {
+      "date": "2021-11-23",
+      "player": "Bdd",
+      "role": "mid",
+      "from": "50095968",
+      "to": "50096404"
+    },
+    {
+      "date": "2022-11-23",
+      "player": "Bdd",
+      "role": "mid",
+      "from": "50096404",
+      "to": "50096412"
+    },
+    {
+      "date": "2019-12-09",
+      "player": "Kingen",
+      "role": "top",
+      "from": "50096412",
+      "to": "50095971"
+    },
+    {
+      "date": "2020-11-28",
+      "player": "Kingen",
+      "role": "top",
+      "from": "50095971",
+      "to": "50090229"
+    },
+    {
+      "date": "2022-11-24",
+      "player": "Kingen",
+      "role": "top",
+      "from": "50090229",
+      "to": "50095967"
+    },
+    {
+      "date": "2023-11-23",
+      "player": "Kingen",
+      "role": "top",
+      "from": "50095967",
+      "to": "50096114"
+    },
+    {
+      "date": "2024-11-22",
+      "player": "Kingen",
+      "role": "top",
+      "from": "50096114",
+      "to": "50096404"
+    },
+    {
+      "date": "2022-12-02",
+      "player": "Pyosik",
+      "role": "jungle",
+      "from": "50090229",
+      "to": "50096034"
+    },
+    {
+      "date": "2023-11-25",
+      "player": "Pyosik",
+      "role": "jungle",
+      "from": "50096034",
+      "to": "50096412"
+    },
+    {
+      "date": "2024-11-19",
+      "player": "Pyosik",
+      "role": "jungle",
+      "from": "50096412",
+      "to": "50148205"
+    },
+    {
+      "date": "2024-11-26",
+      "player": "Andil",
+      "role": "support",
+      "from": "50148205",
+      "to": "50090229"
+    },
+    {
+      "date": "2014-11-11",
+      "player": "Deft",
+      "role": "bottom",
+      "from": "50095968",
+      "to": "50082583"
+    },
+    {
+      "date": "2016-11-30",
+      "player": "Deft",
+      "role": "bottom",
+      "from": "50082583",
+      "to": "50096412"
+    },
+    {
+      "date": "2018-11-26",
+      "player": "Deft",
+      "role": "bottom",
+      "from": "50096412",
+      "to": "50090229"
+    },
+    {
+      "date": "2020-11-23",
+      "player": "Deft",
+      "role": "bottom",
+      "from": "50090229",
+      "to": "50095967"
+    },
+    {
+      "date": "2021-12-04",
+      "player": "Deft",
+      "role": "bottom",
+      "from": "50095967",
+      "to": "50090229"
+    },
+    {
+      "date": "2022-11-23",
+      "player": "Deft",
+      "role": "bottom",
+      "from": "50090229",
+      "to": "50096114"
+    },
+    {
+      "date": "2023-11-25",
+      "player": "Deft",
+      "role": "bottom",
+      "from": "50096114",
+      "to": "50096412"
+    },
+    {
+      "date": "2026-11-19",
+      "player": "Deft",
+      "role": "bottom",
+      "from": "50096412",
+      "to": "50096404"
     }
   ]
 }
