@@ -1,5 +1,5 @@
 {
-  "version": 121,
+  "version": 122,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1239,6 +1239,20 @@
           "realName": "Pyun Min-ki",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1769086215440_image6-2026-01-22T134944.828.png"
+        },
+        {
+          "name": "Heru",
+          "role": "mid",
+          "realName": "Kim Min-seong",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1768348275758_heru.png"
+        },
+        {
+          "name": "Way",
+          "role": "support",
+          "realName": "Han Gil",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1784888696000_Way-01.png"
         }
       ],
       "coaches": [
@@ -2891,13 +2905,6 @@
           "photoUrl": "https://static.lolesports.com/players/1784888701799_Daglas-01.png"
         },
         {
-          "name": "Way",
-          "role": "support",
-          "realName": "Han Gil",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1784888696000_Way-01.png"
-        },
-        {
           "name": "Jackies",
           "role": "mid",
           "realName": "Adam Jeřábek",
@@ -3229,15 +3236,7 @@
           "nationality": "中国"
         }
       ],
-      "academyPlayers": [
-        {
-          "name": "Heru",
-          "role": "mid",
-          "realName": "Kim Min-seong",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1768348275758_heru.png"
-        }
-      ],
+      "academyPlayers": [],
       "coaches": []
     },
     "50097939": {
@@ -6402,6 +6401,244 @@
       "role": "top",
       "from": "50095967",
       "to": "50096406"
+    },
+    {
+      "date": "2021-12-15",
+      "player": "Crisp",
+      "role": "support",
+      "from": "50096135",
+      "to": "50095971"
+    },
+    {
+      "date": "2022-12-15",
+      "player": "Crisp",
+      "role": "support",
+      "from": "50095971",
+      "to": "50118473"
+    },
+    {
+      "date": "2024-11-29",
+      "player": "Crisp",
+      "role": "support",
+      "from": "50118473",
+      "to": "50096050"
+    },
+    {
+      "date": "2025-07-04",
+      "player": "Crisp",
+      "role": "support",
+      "from": "50096050",
+      "to": "50118473"
+    },
+    {
+      "date": "2026-07-14",
+      "player": "Crisp",
+      "role": "support",
+      "from": "50118473",
+      "to": "50095975"
+    },
+    {
+      "date": "2025-12-11",
+      "player": "Tangyuan",
+      "role": "mid",
+      "from": "50096405",
+      "to": "50095975"
+    },
+    {
+      "date": "2021-01-06",
+      "player": "Burdol",
+      "role": "top",
+      "from": "50096406",
+      "to": "50095968"
+    },
+    {
+      "date": "2021-12-01",
+      "player": "Burdol",
+      "role": "top",
+      "from": "50095968",
+      "to": "50096114"
+    },
+    {
+      "date": "2022-12-05",
+      "player": "Burdol",
+      "role": "top",
+      "from": "50096114",
+      "to": "50137488"
+    },
+    {
+      "date": "2023-12-05",
+      "player": "Burdol",
+      "role": "top",
+      "from": "50137488",
+      "to": "50095975"
+    },
+    {
+      "date": "2024-11-29",
+      "player": "Burdol",
+      "role": "top",
+      "from": "50095975",
+      "to": "50124413"
+    },
+    {
+      "date": "2025-06-10",
+      "player": "Burdol",
+      "role": "top",
+      "from": "50124413",
+      "to": "50096404"
+    },
+    {
+      "date": "2026-03-27",
+      "player": "Burdol",
+      "role": "top",
+      "from": "50096404",
+      "to": "50095975"
+    },
+    {
+      "date": "2021-12-14",
+      "player": "Photic",
+      "role": "bottom",
+      "from": "50096050",
+      "to": "50096193"
+    },
+    {
+      "date": "2024-12-12",
+      "player": "Photic",
+      "role": "bottom",
+      "from": "50096193",
+      "to": "50095983"
+    },
+    {
+      "date": "2025-12-11",
+      "player": "Photic",
+      "role": "bottom",
+      "from": "50095983",
+      "to": "50095976"
+    },
+    {
+      "date": "2026-04-19",
+      "player": "Photic",
+      "role": "bottom",
+      "from": "50095976",
+      "to": "50095981"
+    },
+    {
+      "date": "2026-07-21",
+      "player": "Photic",
+      "role": "bottom",
+      "from": "50095981",
+      "to": "50096193"
+    },
+    {
+      "date": "2020-05-25",
+      "player": "Weiwei",
+      "role": "jungle",
+      "from": "50118473",
+      "to": "50096193"
+    },
+    {
+      "date": "2020-10-11",
+      "player": "Weiwei",
+      "role": "jungle",
+      "from": "50096193",
+      "to": "50118473"
+    },
+    {
+      "date": "2020-12-17",
+      "player": "Weiwei",
+      "role": "jungle",
+      "from": "50118473",
+      "to": "50096193"
+    },
+    {
+      "date": "2021-05-27",
+      "player": "Weiwei",
+      "role": "jungle",
+      "from": "50096193",
+      "to": "50095971"
+    },
+    {
+      "date": "2023-05-27",
+      "player": "Weiwei",
+      "role": "jungle",
+      "from": "50095971",
+      "to": "50118473"
+    },
+    {
+      "date": "2023-12-12",
+      "player": "Weiwei",
+      "role": "jungle",
+      "from": "50118473",
+      "to": "50095983"
+    },
+    {
+      "date": "2024-12-12",
+      "player": "Heng",
+      "role": "jungle",
+      "from": "50095977",
+      "to": "50095981"
+    },
+    {
+      "date": "2025-12-11",
+      "player": "Heng",
+      "role": "jungle",
+      "from": "50095981",
+      "to": "50095975"
+    },
+    {
+      "date": "2023-06-18",
+      "player": "Shaoye",
+      "role": "bottom",
+      "from": "50095984",
+      "to": "50095976"
+    },
+    {
+      "date": "2023-12-15",
+      "player": "Shaoye",
+      "role": "bottom",
+      "from": "50095976",
+      "to": "50095975"
+    },
+    {
+      "date": "2023-01-23",
+      "player": "Heru",
+      "role": "mid",
+      "from": "50096259",
+      "to": "50096114"
+    },
+    {
+      "date": "2023-10-21",
+      "player": "Heru",
+      "role": "mid",
+      "from": "50096114",
+      "to": "50096406"
+    },
+    {
+      "date": "2024-12-01",
+      "player": "Heru",
+      "role": "mid",
+      "from": "50096406",
+      "to": "50096264"
+    },
+    {
+      "date": "2025-12-10",
+      "player": "Heru",
+      "role": "mid",
+      "from": "50096264",
+      "to": "50097761"
+    },
+    {
+      "date": "2026-12-01",
+      "player": "Heru",
+      "role": "mid",
+      "from": "50097761",
+      "to": "50095967"
+    },
+    {
+      "date": "2026-12-01",
+      "player": "Way",
+      "role": "support",
+      "from": "50096423",
+      "to": "50095967"
     }
   ]
 }
