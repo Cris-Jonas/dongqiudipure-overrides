@@ -1,5 +1,5 @@
 {
-  "version": 113,
+  "version": 114,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -2866,13 +2866,6 @@
           "photoUrl": "https://static.lolesports.com/players/1769232968075_HongSuo.png"
         },
         {
-          "name": "ShiauC",
-          "role": "support",
-          "realName": "Liu Chia-hao",
-          "nationality": "中国台湾",
-          "photoUrl": "https://static.lolesports.com/players/1769233035363_ShiauC.png"
-        },
-        {
           "name": "XiaoXiang",
           "role": "mid",
           "realName": "Liao Yi-xiang",
@@ -2989,6 +2982,13 @@
           "role": "mid",
           "nationality": "中国台湾",
           "photoUrl": "https://static.lolesports.com/players/1785926085225_Uniboy.png"
+        },
+        {
+          "name": "ShiauC",
+          "role": "support",
+          "realName": "Liu Chia-hao",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769233035363_ShiauC.png"
         }
       ],
       "academyPlayers": [],
@@ -4526,6 +4526,41 @@
       "role": "bottom",
       "from": "50095968",
       "to": "50095977"
+    },
+    {
+      "date": "2026-12-24",
+      "player": "ShiauC",
+      "role": "support",
+      "from": "50119587",
+      "to": "50127754"
+    },
+    {
+      "date": "2023-04-22",
+      "player": "ShiauC",
+      "role": "support",
+      "from": "50106368",
+      "to": "50124449"
+    },
+    {
+      "date": "2023-12-12",
+      "player": "ShiauC",
+      "role": "support",
+      "from": "50124449",
+      "to": "50097932"
+    },
+    {
+      "date": "2025-01-24",
+      "player": "ShiauC",
+      "role": "support",
+      "from": "50097932",
+      "to": "50119587"
+    },
+    {
+      "date": "2020-12-17",
+      "player": "Tarzan",
+      "role": "jungle",
+      "from": "riot:GRF",
+      "to": "50095983"
     }
   ]
 }
