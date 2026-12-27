@@ -1,5 +1,5 @@
 {
-  "version": 129,
+  "version": 130,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -720,6 +720,18 @@
           "start": "2023-12-15",
           "end": "2024-12-12",
           "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50137488-1f46c298.png"
+        },
+        {
+          "name": "LSB",
+          "start": "2020-12-14",
+          "end": "2021-06-01",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50137488-86bdf8d3.webp"
+        },
+        {
+          "name": "SB",
+          "start": "2018-12-18",
+          "end": "2020-12-14",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50137488-cda4394f.webp"
         }
       ]
     },
