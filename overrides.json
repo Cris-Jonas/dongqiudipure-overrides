@@ -1,5 +1,5 @@
 {
-  "version": 127,
+  "version": 128,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1971,13 +1971,6 @@
           "photoUrl": "https://static.lolesports.com/players/1775226028458_zuian.png"
         },
         {
-          "name": "369",
-          "role": "top",
-          "realName": "Bai Jia-Hao",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768347704727_369.png"
-        },
-        {
           "name": "HongQ",
           "role": "mid",
           "realName": "Tsai Ming-Hong",
@@ -2004,13 +1997,6 @@
           "realName": "Luo Jun-Hao",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768348442737_junhao.png"
-        },
-        {
-          "name": "XBY",
-          "role": "jungle",
-          "realName": "Pan Xin",
-          "nationality": "中国",
-          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50096050-xby-2d1adc0b.webp"
         }
       ],
       "academyPlayers": [
@@ -2027,6 +2013,20 @@
           "realName": "Yu Wen-Bo",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768348354504_jackeylove.png"
+        },
+        {
+          "name": "369",
+          "role": "top",
+          "realName": "Bai Jia-Hao",
+          "nationality": "中国",
+          "photoUrl": "https://static.lolesports.com/players/1768347704727_369.png"
+        },
+        {
+          "name": "XBY",
+          "role": "jungle",
+          "realName": "Pan Xin",
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50096050-xby-2d1adc0b.webp"
         }
       ],
       "coaches": []
@@ -3591,13 +3591,6 @@
     "50119583": {
       "players": [
         {
-          "name": "Pretender",
-          "role": "mid",
-          "realName": "Ng Cheuk Lun Jason",
-          "nationality": "中国香港",
-          "photoUrl": "https://static.lolesports.com/players/1705749359359_FAKPretender.png"
-        },
-        {
           "name": "Holo",
           "role": "jungle",
           "realName": "Tsang Tak Lam",
@@ -3638,35 +3631,41 @@
           "photoUrl": "https://static.lolesports.com/players/1769232940755_Pop9.png"
         },
         {
+          "name": "Feng",
+          "role": "support",
+          "realName": "Chen Chun-feng",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769233007340_Feng.png"
+        },
+        {
+          "name": "Chich1",
+          "role": "bottom",
+          "realName": "Wu Chi-Hsuan",
+          "nationality": "中国台湾"
+        },
+        {
+          "name": "Pretender",
+          "role": "mid",
+          "realName": "Ng Cheuk Lun Jason",
+          "nationality": "中国香港",
+          "photoUrl": "https://static.lolesports.com/players/1705749359359_FAKPretender.png"
+        },
+        {
+          "name": "Driver",
+          "role": "top",
+          "realName": "Shen Tsung-hua",
+          "nationality": "中国台湾"
+        }
+      ],
+      "academyPlayers": [
+        {
           "name": "Flauren",
           "role": "top",
           "realName": "Lo Chak Kin",
           "nationality": "中国香港",
           "photoUrl": "https://static.lolesports.com/players/1769232909918_Flauren.png"
-        },
-        {
-          "name": "HongSuo",
-          "role": "mid",
-          "realName": "Kuo Bei-yi",
-          "nationality": "中国台湾",
-          "photoUrl": "https://static.lolesports.com/players/1769232968075_HongSuo.png"
-        },
-        {
-          "name": "XiaoXiang",
-          "role": "mid",
-          "realName": "Liao Yi-xiang",
-          "nationality": "中国台湾",
-          "photoUrl": "https://static.lolesports.com/players/1769233082016_XiaoXiang.png"
-        },
-        {
-          "name": "Feng",
-          "role": "bottom",
-          "realName": "Chen Chun-feng",
-          "nationality": "中国台湾",
-          "photoUrl": "https://static.lolesports.com/players/1769233007340_Feng.png"
         }
       ],
-      "academyPlayers": [],
       "coaches": [
         {
           "name": "REFRA1N",
@@ -3810,6 +3809,13 @@
           "realName": "Chen Yi-Chin",
           "nationality": "中国台湾",
           "photoUrl": "https://static.lolesports.com/players/1775222062914_1Jiang.png"
+        },
+        {
+          "name": "HongSuo",
+          "role": "mid",
+          "realName": "Kuo Bei-yi",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769232968075_HongSuo.png"
         }
       ],
       "academyPlayers": [],
@@ -4013,6 +4019,13 @@
           "realName": "Liu Chia-hao",
           "nationality": "中国台湾",
           "photoUrl": "https://static.lolesports.com/players/1769233035363_ShiauC.png"
+        },
+        {
+          "name": "XiaoXiang",
+          "role": "mid",
+          "realName": "Liao Yi-xiang",
+          "nationality": "中国台湾",
+          "photoUrl": "https://static.lolesports.com/players/1769233082016_XiaoXiang.png"
         }
       ],
       "academyPlayers": [],
@@ -7551,6 +7564,27 @@
       "role": "bottom",
       "from": "50096139",
       "to": "50157660"
+    },
+    {
+      "date": "2026-12-26",
+      "player": "Pretender",
+      "role": "mid",
+      "from": "50119583",
+      "to": "50119587"
+    },
+    {
+      "date": "2026-12-09",
+      "player": "HongSuo",
+      "role": "mid",
+      "from": "50119587",
+      "to": "50124449"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "XiaoXiang",
+      "role": "mid",
+      "from": "50119587",
+      "to": "50127754"
     }
   ]
 }
