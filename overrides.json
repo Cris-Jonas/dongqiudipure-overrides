@@ -1,5 +1,5 @@
 {
-  "version": 133,
+  "version": 134,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -373,7 +373,16 @@
       "fullName": "CERBERUS Esports"
     },
     "50096404": {
-      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096404-33f05f69.webp"
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096404-33f05f69.webp",
+      "history": [
+        {
+          "name": "DYN",
+          "start": "2019-05-29",
+          "end": "2020-12-17",
+          "logo": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096404-a5515a5a.webp",
+          "logoDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/history/50096404-dark-24d90ce4.webp"
+        }
+      ]
     },
     "50096406": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50096406.png",
@@ -6308,7 +6317,7 @@
       "date": "2026-12-24",
       "player": "Renard",
       "role": "mid",
-      "from": "50106368",
+      "from": "50095976",
       "to": "riot:XLG"
     },
     {
@@ -6352,13 +6361,6 @@
       "role": "support",
       "from": "50082583",
       "to": "50095975"
-    },
-    {
-      "date": "2026-11-08",
-      "player": "Renard",
-      "role": "mid",
-      "from": "50095976",
-      "to": "50106368"
     },
     {
       "date": "2016-03-23",
@@ -7619,6 +7621,181 @@
       "role": "mid",
       "from": "50096114",
       "to": "50096078"
+    },
+    {
+      "date": "2026-07-20",
+      "player": "Ycx",
+      "role": "support",
+      "from": "50095975",
+      "to": "50095983"
+    },
+    {
+      "date": "2024-11-19",
+      "player": "Peter",
+      "role": "support",
+      "from": "50096404",
+      "to": "50096412"
+    },
+    {
+      "date": "2025-11-20",
+      "player": "Peter",
+      "role": "support",
+      "from": "50096412",
+      "to": "50148205"
+    },
+    {
+      "date": "2025-11-19",
+      "player": "Sponge",
+      "role": "jungle",
+      "from": "50090229",
+      "to": "50096404"
+    },
+    {
+      "date": "2026-12-17",
+      "player": "charlotte",
+      "role": "mid",
+      "from": "50095981",
+      "to": "riot:TE"
+    },
+    {
+      "date": "2026-12-18",
+      "player": "Juice",
+      "role": "top",
+      "from": "50096405",
+      "to": "riot:TE"
+    },
+    {
+      "date": "2022-12-01",
+      "player": "DuDu",
+      "role": "top",
+      "from": "50095967",
+      "to": "50148205"
+    },
+    {
+      "date": "2021-11-16",
+      "player": "Clozer",
+      "role": "mid",
+      "from": "50096406",
+      "to": "50137488"
+    },
+    {
+      "date": "2024-11-20",
+      "player": "Clozer",
+      "role": "mid",
+      "from": "50137488",
+      "to": "50096259"
+    },
+    {
+      "date": "2025-11-21",
+      "player": "Clozer",
+      "role": "mid",
+      "from": "50096259",
+      "to": "50148205"
+    },
+    {
+      "date": "2021-12-01",
+      "player": "deokdam",
+      "role": "bottom",
+      "from": "50096404",
+      "to": "50096114"
+    },
+    {
+      "date": "2022-12-03",
+      "player": "deokdam",
+      "role": "bottom",
+      "from": "50096114",
+      "to": "50090229"
+    },
+    {
+      "date": "2023-12-14",
+      "player": "deokdam",
+      "role": "bottom",
+      "from": "50090229",
+      "to": "50096135"
+    },
+    {
+      "date": "2024-11-20",
+      "player": "deokdam",
+      "role": "bottom",
+      "from": "50096135",
+      "to": "50096412"
+    },
+    {
+      "date": "2025-11-20",
+      "player": "deokdam",
+      "role": "bottom",
+      "from": "50096412",
+      "to": "50148205"
+    },
+    {
+      "date": "2019-11-21",
+      "player": "Cuzz",
+      "role": "jungle",
+      "from": "50090229",
+      "to": "50096406"
+    },
+    {
+      "date": "2021-11-19",
+      "player": "Cuzz",
+      "role": "jungle",
+      "from": "50096406",
+      "to": "50096412"
+    },
+    {
+      "date": "2023-12-05",
+      "player": "Cuzz",
+      "role": "jungle",
+      "from": "50096412",
+      "to": "50148205"
+    },
+    {
+      "date": "2024-11-21",
+      "player": "Cuzz",
+      "role": "jungle",
+      "from": "50148205",
+      "to": "50096412"
+    },
+    {
+      "date": "2026-11-17",
+      "player": "Cuzz",
+      "role": "jungle",
+      "from": "50096412",
+      "to": "50148205"
+    },
+    {
+      "date": "2018-11-22",
+      "player": "Ucal",
+      "role": "mid",
+      "from": "50096412",
+      "to": "50148205"
+    },
+    {
+      "date": "2020-01-14",
+      "player": "Ucal",
+      "role": "mid",
+      "from": "50148205",
+      "to": "riot:GRF"
+    },
+    {
+      "date": "2020-05-27",
+      "player": "Ucal",
+      "role": "mid",
+      "from": "riot:GRF",
+      "to": "50096412"
+    },
+    {
+      "date": "2022-01-14",
+      "player": "Ucal",
+      "role": "mid",
+      "from": "50096412",
+      "to": "50097761"
+    },
+    {
+      "date": "2024-11-22",
+      "player": "Ucal",
+      "role": "mid",
+      "from": "50097761",
+      "to": "50090229"
     }
   ]
 }
