@@ -1,5 +1,5 @@
 {
-  "version": 135,
+  "version": 136,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1638,6 +1638,13 @@
           "realName": "Liu Yuxuan",
           "nationality": "中国",
           "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095977-yxl-0df9d15d.webp"
+        },
+        {
+          "name": "Moham",
+          "role": "support",
+          "realName": "Jeong Jae-hun",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1768348738615_moham.png"
         }
       ],
       "academyPlayers": [
@@ -3613,13 +3620,6 @@
           "realName": "Peng Hao",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1768349300073_xiaohao.png"
-        },
-        {
-          "name": "Moham",
-          "role": "support",
-          "realName": "Jeong Jae-hun",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1768348738615_moham.png"
         }
       ],
       "coaches": []
@@ -7929,6 +7929,13 @@
       "role": "support",
       "from": "50124413",
       "to": "50135737"
+    },
+    {
+      "date": "2026-12-30",
+      "player": "Moham",
+      "role": "support",
+      "from": "50118473",
+      "to": "50095977"
     }
   ]
 }
