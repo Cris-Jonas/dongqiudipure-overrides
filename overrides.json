@@ -1,5 +1,5 @@
 {
-  "version": 138,
+  "version": 139,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1651,13 +1651,6 @@
     "50095983": {
       "players": [
         {
-          "name": "MISSING",
-          "role": "support",
-          "realName": "Lou Yun-Feng",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768348695392_missing.png"
-        },
-        {
           "name": "1xn",
           "role": "bottom",
           "realName": "Li Sau Nam",
@@ -1666,20 +1659,6 @@
             "中国"
           ],
           "photoUrl": "https://static.lolesports.com/players/1768347726528_1xn.png"
-        },
-        {
-          "name": "sheer",
-          "role": "top",
-          "realName": "Xu Wen-Jie",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768349102228_sheer.png"
-        },
-        {
-          "name": "Croco",
-          "role": "jungle",
-          "realName": "Kim Dong-beom",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1768347904257_croco.png"
         },
         {
           "name": "xiaofang",
@@ -1702,14 +1681,7 @@
           "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095983-thehank-4529439d.webp"
         }
       ],
-      "academyPlayers": [
-        {
-          "name": "Nia",
-          "role": "mid",
-          "realName": "Zou Guang-Lu",
-          "nationality": "中国"
-        }
-      ],
+      "academyPlayers": [],
       "coaches": []
     },
     "50095984": {
@@ -7935,6 +7907,34 @@
       "role": "jungle",
       "from": "50082583",
       "to": "free"
+    },
+    {
+      "date": "2026-12-12",
+      "player": "MISSING",
+      "role": "support",
+      "from": "50095983",
+      "to": "free"
+    },
+    {
+      "date": "2026-12-12",
+      "player": "sheer",
+      "role": "top",
+      "from": "50095983",
+      "to": "free"
+    },
+    {
+      "date": "2026-12-11",
+      "player": "Nia",
+      "role": "mid",
+      "from": "50095983",
+      "to": "free"
+    },
+    {
+      "date": "2026-07-11",
+      "player": "Croco",
+      "role": "jungle",
+      "from": "50095983",
+      "to": "free"
     }
   ],
   "freeAgents": [
@@ -8000,6 +8000,41 @@
       "nationality": "中国",
       "since": "2026-12-31",
       "fromTeamId": "50082583"
+    },
+    {
+      "name": "MISSING",
+      "role": "support",
+      "realName": "Lou Yun-Feng",
+      "photoUrl": "https://static.lolesports.com/players/1768348695392_missing.png",
+      "nationality": "中国",
+      "since": "2026-12-12",
+      "fromTeamId": "50095983"
+    },
+    {
+      "name": "sheer",
+      "role": "top",
+      "realName": "Xu Wen-Jie",
+      "photoUrl": "https://static.lolesports.com/players/1768349102228_sheer.png",
+      "nationality": "中国",
+      "since": "2026-12-12",
+      "fromTeamId": "50095983"
+    },
+    {
+      "name": "Nia",
+      "role": "mid",
+      "realName": "Zou Guang-Lu",
+      "nationality": "中国",
+      "since": "2026-12-11",
+      "fromTeamId": "50095983"
+    },
+    {
+      "name": "Croco",
+      "role": "jungle",
+      "realName": "Kim Dong-beom",
+      "photoUrl": "https://static.lolesports.com/players/1768347904257_croco.png",
+      "nationality": "韩国",
+      "since": "2026-07-11",
+      "fromTeamId": "50095983"
     }
   ]
 }
