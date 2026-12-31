@@ -1,5 +1,5 @@
 {
-  "version": 142,
+  "version": 143,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1655,9 +1655,6 @@
           "role": "bottom",
           "realName": "Li Sau Nam",
           "nationality": "中国香港",
-          "otherNationalities": [
-            "中国"
-          ],
           "photoUrl": "https://static.lolesports.com/players/1768347726528_1xn.png"
         },
         {
@@ -7946,6 +7943,13 @@
       "role": "mid",
       "from": "50096420",
       "to": "free"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Beichuan",
+      "role": "jungle",
+      "from": "free",
+      "to": "50097761"
     }
   ],
   "freeAgents": [
