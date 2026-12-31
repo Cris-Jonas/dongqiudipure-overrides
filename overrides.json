@@ -1,5 +1,5 @@
 {
-  "version": 140,
+  "version": 141,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -5866,13 +5866,6 @@
       "to": "50095971"
     },
     {
-      "date": "2026-12-22",
-      "player": "Beichuan",
-      "role": "jungle",
-      "from": "50095971",
-      "to": "50097761"
-    },
-    {
       "date": "2023-01-11",
       "player": "Angel",
       "role": "mid",
@@ -7928,6 +7921,13 @@
       "player": "Croco",
       "role": "jungle",
       "from": "50095983",
+      "to": "free"
+    },
+    {
+      "date": "2025-12-08",
+      "player": "Beichuan",
+      "role": "jungle",
+      "from": "50095971",
       "to": "free"
     }
   ],
