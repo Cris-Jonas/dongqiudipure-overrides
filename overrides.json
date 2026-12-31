@@ -1,5 +1,5 @@
 {
-  "version": 141,
+  "version": 142,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -2794,33 +2794,22 @@
       ],
       "academyPlayers": [
         {
-          "name": "Lukezy",
-          "role": "none",
-          "photoUrl": "https://static.lolesports.com/players/download.png"
-        },
-        {
           "name": "FIESTA",
           "role": "mid",
           "realName": "An Hyeon-seo",
           "nationality": "韩国",
           "photoUrl": "https://static.lolesports.com/players/1784888585781_Fiesta-01.png"
-        },
-        {
-          "name": "Humanoid",
-          "role": "mid",
-          "realName": "Marek Brázda",
-          "nationality": "捷克",
-          "photoUrl": "https://static.lolesports.com/players/1774651500920_humanoid.png"
-        },
-        {
-          "name": "Fleshy",
-          "role": "support",
-          "realName": "Kadir Kemiksiz",
-          "nationality": "土耳其",
-          "photoUrl": "https://static.lolesports.com/players/1784888597989_Fleshy-01.png"
         }
       ],
-      "coaches": []
+      "coaches": [
+        {
+          "name": "Lukezy",
+          "role": "coach",
+          "realName": "Luka Trumbić",
+          "nationality": "克罗地亚",
+          "photoUrl": "https://static.lolesports.com/players/download.png"
+        }
+      ]
     },
     "50096423": {
       "players": [
@@ -2850,13 +2839,6 @@
           "realName": "Tolga Ölmez",
           "nationality": "土耳其",
           "photoUrl": "https://static.lolesports.com/players/1784888684908_Serin-01.png"
-        },
-        {
-          "name": "Daglas",
-          "role": "jungle",
-          "realName": "Kacper Dagiel",
-          "nationality": "波兰",
-          "photoUrl": "https://static.lolesports.com/players/1784888701799_Daglas-01.png"
         },
         {
           "name": "Jackies",
@@ -3282,6 +3264,20 @@
           "role": "support",
           "nationality": "法国",
           "photoUrl": "https://static.lolesports.com/players/1784889264734_Stend-01.png"
+        },
+        {
+          "name": "Daglas",
+          "role": "jungle",
+          "realName": "Kacper Dagiel",
+          "nationality": "波兰",
+          "photoUrl": "https://static.lolesports.com/players/1784888701799_Daglas-01.png"
+        },
+        {
+          "name": "Fleshy",
+          "role": "support",
+          "realName": "Kadir Kemiksiz",
+          "nationality": "土耳其",
+          "photoUrl": "https://static.lolesports.com/players/1784888597989_Fleshy-01.png"
         }
       ],
       "academyPlayers": [
@@ -7929,6 +7925,27 @@
       "role": "jungle",
       "from": "50095971",
       "to": "free"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Daglas",
+      "role": "jungle",
+      "from": "50096423",
+      "to": "50097940"
+    },
+    {
+      "date": "2026-12-22",
+      "player": "Fleshy",
+      "role": "support",
+      "from": "50096420",
+      "to": "50097940"
+    },
+    {
+      "date": "2026-07-20",
+      "player": "Humanoid",
+      "role": "mid",
+      "from": "50096420",
+      "to": "free"
     }
   ],
   "freeAgents": [
@@ -8029,6 +8046,15 @@
       "nationality": "韩国",
       "since": "2026-07-11",
       "fromTeamId": "50095983"
+    },
+    {
+      "name": "Humanoid",
+      "role": "mid",
+      "realName": "Marek Brázda",
+      "photoUrl": "https://static.lolesports.com/players/1774651500920_humanoid.png",
+      "nationality": "捷克",
+      "since": "2026-07-20",
+      "fromTeamId": "50096420"
     }
   ]
 }
