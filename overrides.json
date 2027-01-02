@@ -1,5 +1,5 @@
 {
-  "version": 145,
+  "version": 146,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -631,7 +631,7 @@
       "status": "exited",
       "fullName": "Misfits Gaming",
       "country": "德国",
-      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50118981-16e71f27.webp"
+      "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50118981-44c186b0.webp"
     },
     "50119583": {
       "crestUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50119583-8b295862.webp",
@@ -1073,13 +1073,6 @@
           "photoUrl": "https://static.lolesports.com/players/1768549998426_Caps-01.png"
         },
         {
-          "name": "Labrov",
-          "role": "support",
-          "realName": "Lampros Papoutsakis",
-          "nationality": "希腊",
-          "photoUrl": "https://static.lolesports.com/players/1768549989298_Labrov-01.png"
-        },
-        {
           "name": "Rooster",
           "role": "top",
           "realName": "Shin Yun-hwan",
@@ -1105,7 +1098,13 @@
       "coaches": [
         {
           "name": "Rodrigo",
-          "role": "coach"
+          "role": "coach",
+          "realName": "Rodrigo Domingues Oliveira",
+          "nationality": "葡萄牙",
+          "otherNationalities": [
+            "巴西"
+          ],
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50093632-mye5bagf-654f384e.webp"
         }
       ]
     },
@@ -3158,13 +3157,6 @@
     "50097939": {
       "players": [
         {
-          "name": "Yike",
-          "role": "jungle",
-          "realName": "Martin Sundelin",
-          "nationality": "瑞典",
-          "photoUrl": "https://static.lolesports.com/players/1768550195190_Yike-01.png"
-        },
-        {
           "name": "Caliste",
           "role": "bottom",
           "realName": "Caliste Henry-Hennebert",
@@ -4919,7 +4911,7 @@
       "to": "50097939"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-11-30",
       "player": "Rooster",
       "role": "top",
       "from": "50097940",
@@ -7983,6 +7975,55 @@
       "role": "jungle",
       "from": "50118473",
       "to": "free"
+    },
+    {
+      "date": "2026-11-18",
+      "player": "Yike",
+      "role": "jungle",
+      "from": "50097939",
+      "to": "free"
+    },
+    {
+      "date": "2026-11-16",
+      "player": "Labrov",
+      "role": "support",
+      "from": "50093632",
+      "to": "free"
+    },
+    {
+      "date": "2019-11-18",
+      "player": "Hans Sama",
+      "role": "bottom",
+      "from": "50118981",
+      "to": "50096189"
+    },
+    {
+      "date": "2021-11-23",
+      "player": "Hans Sama",
+      "role": "bottom",
+      "from": "50096189",
+      "to": "50096034"
+    },
+    {
+      "date": "2022-12-22",
+      "player": "Hans Sama",
+      "role": "bottom",
+      "from": "50096034",
+      "to": "50093632"
+    },
+    {
+      "date": "2018-11-29",
+      "player": "Caps",
+      "role": "mid",
+      "from": "50096039",
+      "to": "50093632"
+    },
+    {
+      "date": "2025-07-19",
+      "player": "Rooster",
+      "role": "top",
+      "from": "50095967",
+      "to": "50097940"
     }
   ],
   "freeAgents": [
@@ -8137,6 +8178,24 @@
       "nationality": "中国",
       "since": "2026-11-26",
       "fromTeamId": "50118473"
+    },
+    {
+      "name": "Yike",
+      "role": "jungle",
+      "realName": "Martin Sundelin",
+      "photoUrl": "https://static.lolesports.com/players/1768550195190_Yike-01.png",
+      "nationality": "瑞典",
+      "since": "2026-11-18",
+      "fromTeamId": "50097939"
+    },
+    {
+      "name": "Labrov",
+      "role": "support",
+      "realName": "Lampros Papoutsakis",
+      "photoUrl": "https://static.lolesports.com/players/1768549989298_Labrov-01.png",
+      "nationality": "希腊",
+      "since": "2026-11-16",
+      "fromTeamId": "50093632"
     }
   ]
 }
