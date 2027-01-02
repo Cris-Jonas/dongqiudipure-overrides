@@ -1,5 +1,5 @@
 {
-  "version": 144,
+  "version": 145,
   "teams": {
     "50082583": {
       "crestUrlDark": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/crests/50082583-dark.png",
@@ -1440,7 +1440,8 @@
           "name": "lingyo",
           "role": "mid",
           "realName": "Wang Jie",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095971-mye467ip-ae797bdc.webp"
         },
         {
           "name": "Flandre",
@@ -1455,19 +1456,22 @@
           "name": "Daeny",
           "role": "coach",
           "realName": "Yang Dae-in",
-          "nationality": "韩国"
+          "nationality": "韩国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095971-mye47rq4-ccd27b7d.webp"
         },
         {
           "name": "Ben",
           "role": "coach",
           "realName": "Nam Dong-hyun",
-          "nationality": "韩国"
+          "nationality": "韩国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095971-mye48izi-0c0f9ee2.webp"
         },
         {
           "name": "Chieh",
           "role": "coach",
           "realName": "Li Chieh",
-          "nationality": "中国台湾"
+          "nationality": "中国台湾",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095971-mye486gm-fc8d0758.webp"
         }
       ]
     },
@@ -1478,7 +1482,7 @@
           "role": "support",
           "realName": "Liu Qing-Song",
           "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1753285845967_image6216.png"
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095975-mye4gww8-11e0617a.webp"
         },
         {
           "name": "Tangyuan",
@@ -1506,7 +1510,7 @@
           "role": "jungle",
           "realName": "Wei Bo-Han",
           "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1753283383859_image675.png"
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095975-mye4gzgs-cf064c7e.webp"
         }
       ],
       "academyPlayers": [],
@@ -1520,13 +1524,6 @@
           "realName": "Yan Yang-Wei",
           "nationality": "中国",
           "photoUrl": "https://static.lolesports.com/players/1775225991291_wei.png"
-        },
-        {
-          "name": "TheShy",
-          "role": "top",
-          "realName": "Kang Seung-lok",
-          "nationality": "韩国",
-          "photoUrl": "https://static.lolesports.com/players/1753279025857_image628.png"
         },
         {
           "name": "Rookie",
@@ -1550,12 +1547,6 @@
           "photoUrl": "https://static.lolesports.com/players/1768347950403_elk.png"
         },
         {
-          "name": "chesterbb",
-          "role": "bottom",
-          "realName": "Yeung Kwan Ho",
-          "nationality": "中国"
-        },
-        {
           "name": "Zika",
           "role": "top",
           "realName": "Tang Hua-Yu",
@@ -1565,11 +1556,18 @@
       ],
       "academyPlayers": [
         {
-          "name": "Assum",
+          "name": "chesterbb",
           "role": "bottom",
-          "realName": "Zou Wei",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768347811166_assum.png"
+          "realName": "Yeung Kwan Ho",
+          "nationality": "中国香港",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095976-mye42cws-8cd671fc.webp"
+        },
+        {
+          "name": "TheShy",
+          "role": "top",
+          "realName": "Kang Seung-lok",
+          "nationality": "韩国",
+          "photoUrl": "https://static.lolesports.com/players/1753279025857_image628.png"
         }
       ],
       "coaches": [
@@ -1577,7 +1575,8 @@
           "name": "BigWei",
           "role": "coach",
           "realName": "Fu Chien-wei",
-          "nationality": "中国台湾"
+          "nationality": "中国台湾",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095976-mye43x00-deed34a7.webp"
         }
       ]
     },
@@ -1594,7 +1593,8 @@
           "name": "Wenbo",
           "role": "top",
           "realName": "Yang Wenbo",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095977-mye44jix-96dd2746.webp"
         },
         {
           "name": "Care",
@@ -1611,13 +1611,6 @@
           "photoUrl": "https://static.lolesports.com/players/1772232334521_leave-Photoroom.png"
         },
         {
-          "name": "Yxl",
-          "role": "mid",
-          "realName": "Liu Yuxuan",
-          "nationality": "中国",
-          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095977-yxl-0df9d15d.webp"
-        },
-        {
           "name": "Moham",
           "role": "support",
           "realName": "Jeong Jae-hun",
@@ -1627,18 +1620,11 @@
       ],
       "academyPlayers": [
         {
-          "name": "Tyrion",
-          "role": "jungle",
-          "realName": "Peng Junbin",
+          "name": "Yxl",
+          "role": "mid",
+          "realName": "Liu Yuxuan",
           "nationality": "中国",
-          "photoUrl": "https://assets.sheepesports.com/esports/lol/players/Tyrion.png"
-        },
-        {
-          "name": "Cube",
-          "role": "top",
-          "realName": "Dai Yi",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768347927566_cube.png"
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095977-yxl-0df9d15d.webp"
         }
       ],
       "coaches": []
@@ -1662,13 +1648,14 @@
           "role": "jungle",
           "realName": "Fang Zhe-Yu",
           "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1753282860904_image6311.png"
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095983-mye4lfcm-a5e6f053.webp"
         },
         {
           "name": "hanghang",
           "role": "support",
           "realName": "Huang Yu-Hang",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095983-mye4k7hn-387c2074.webp"
         },
         {
           "name": "TheHank",
@@ -1724,7 +1711,8 @@
           "name": "YiNova",
           "role": "top",
           "realName": "Zhong Jia-Yi",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50095984-mye4crbi-0560df42.webp"
         }
       ],
       "coaches": []
@@ -2238,7 +2226,8 @@
           "name": "Liangz",
           "role": "bottom",
           "realName": "Li Guo-Liang",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50096137-mye49oml-040ae7ad.webp"
         }
       ],
       "coaches": [
@@ -3135,13 +3124,6 @@
           "photoUrl": "https://static.lolesports.com/players/1775225468701_ahn.png"
         },
         {
-          "name": "Feather",
-          "role": "support",
-          "realName": "Wang Tiancifu",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768347992987_feather.png"
-        },
-        {
           "name": "Angel",
           "role": "mid",
           "realName": "Xiang Tao",
@@ -3166,7 +3148,8 @@
           "name": "hui",
           "role": "top",
           "realName": "Xu Da",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50097761-mye4i5k2-8ae3386f.webp"
         }
       ],
       "academyPlayers": [],
@@ -3498,7 +3481,8 @@
           "name": "Ming",
           "role": "support",
           "realName": "Shi Sen-Ming",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50118473-mye4b220-5d9f6a25.webp"
         },
         {
           "name": "Guwon",
@@ -3522,13 +3506,6 @@
           "realName": "Zhang Wen-Jian",
           "nationality": "中国",
           "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/50118473-later-9f683b5b.webp"
-        },
-        {
-          "name": "Xiaohao",
-          "role": "jungle",
-          "realName": "Peng Hao",
-          "nationality": "中国",
-          "photoUrl": "https://static.lolesports.com/players/1768349300073_xiaohao.png"
         }
       ],
       "coaches": []
@@ -4481,7 +4458,8 @@
           "name": "charlotte",
           "role": "mid",
           "realName": "Xue Le-Hui",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/riot:TE-mye4mvs4-eb8856fb.webp"
         },
         {
           "name": "Juice",
@@ -4648,7 +4626,8 @@
           "name": "climber",
           "role": "jungle",
           "realName": "Wu Hongtao",
-          "nationality": "中国"
+          "nationality": "中国",
+          "photoUrl": "https://cdn.jsdelivr.net/gh/Cris-Jonas/dongqiudipure-overrides@main/players/riot:XLG-mye4m83q-4cc02768.webp"
         },
         {
           "name": "xiaosh1",
@@ -7955,6 +7934,55 @@
       "role": "jungle",
       "from": "free",
       "to": "50097761"
+    },
+    {
+      "date": "2026-11-29",
+      "player": "Assum",
+      "role": "bottom",
+      "from": "50095976",
+      "to": "free"
+    },
+    {
+      "date": "2026-12-08",
+      "player": "Tyrion",
+      "role": "jungle",
+      "from": "50095977",
+      "to": "free"
+    },
+    {
+      "date": "2026-12-08",
+      "player": "Cube",
+      "role": "top",
+      "from": "50095977",
+      "to": "free"
+    },
+    {
+      "date": "2026-07-01",
+      "player": "YiNova",
+      "role": "top",
+      "from": "50096137",
+      "to": "riot:XLG"
+    },
+    {
+      "date": "2026-12-16",
+      "player": "YiNova",
+      "role": "top",
+      "from": "riot:XLG",
+      "to": "50095984"
+    },
+    {
+      "date": "2026-12-17",
+      "player": "Feather",
+      "role": "support",
+      "from": "50097761",
+      "to": "free"
+    },
+    {
+      "date": "2026-11-26",
+      "player": "Xiaohao",
+      "role": "jungle",
+      "from": "50118473",
+      "to": "free"
     }
   ],
   "freeAgents": [
@@ -8064,6 +8092,51 @@
       "nationality": "捷克",
       "since": "2026-07-20",
       "fromTeamId": "50096420"
+    },
+    {
+      "name": "Assum",
+      "role": "bottom",
+      "realName": "Zou Wei",
+      "photoUrl": "https://static.lolesports.com/players/1768347811166_assum.png",
+      "nationality": "中国",
+      "since": "2026-11-29",
+      "fromTeamId": "50095976"
+    },
+    {
+      "name": "Tyrion",
+      "role": "jungle",
+      "realName": "Peng Junbin",
+      "photoUrl": "https://assets.sheepesports.com/esports/lol/players/Tyrion.png",
+      "nationality": "中国",
+      "since": "2026-12-08",
+      "fromTeamId": "50095977"
+    },
+    {
+      "name": "Cube",
+      "role": "top",
+      "realName": "Dai Yi",
+      "photoUrl": "https://static.lolesports.com/players/1768347927566_cube.png",
+      "nationality": "中国",
+      "since": "2026-12-08",
+      "fromTeamId": "50095977"
+    },
+    {
+      "name": "Feather",
+      "role": "support",
+      "realName": "Wang Tiancifu",
+      "photoUrl": "https://static.lolesports.com/players/1768347992987_feather.png",
+      "nationality": "中国",
+      "since": "2026-12-17",
+      "fromTeamId": "50097761"
+    },
+    {
+      "name": "Xiaohao",
+      "role": "jungle",
+      "realName": "Peng Hao",
+      "photoUrl": "https://static.lolesports.com/players/1768349300073_xiaohao.png",
+      "nationality": "中国",
+      "since": "2026-11-26",
+      "fromTeamId": "50118473"
     }
   ]
 }
